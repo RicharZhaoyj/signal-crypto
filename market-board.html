@@ -131,7 +131,8 @@ footer{padding:20px 4px 8px;color:#65738d;text-align:center;font-size:.76rem}foo
     <div class="eyebrow">市场看板 · 资金与风险</div>
     <h1>今天市场在定价什么？</h1>
     <p>用市场宽度、主流币表现、异动榜与成交量，快速建立当日市场观察框架</p>
-    <div class="data-status"><span class="status-dot" aria-hidden="true"></span><span id="dataStatus">正在读取最新行情快照…</span></div>
+    <div class="data-status"><span class="status-dot" aria-hidden="true"></span><span id="dataStatus">正在读取行情快照…</span></div>
+    <p id="snapshotNotice" role="status" style="color:#f4c84a;margin:8px 0;font-size:.9rem">定时快照，并非实时行情。</p>
   </header>
 
   <main class="board-grid">
@@ -201,8 +202,10 @@ footer{padding:20px 4px 8px;color:#65738d;text-align:center;font-size:.76rem}foo
   <footer>Powered by <strong>Signal</strong> · 数据来源：OKX 公共行情快照 · <a href="/">返回 signal.link.cn</a></footer>
 </div>
 
+<script src="/assets/snapshot-freshness.js"></script>
 <script>
 const $ = (id) => document.getElementById(id);
+const boardSnapshot = snapshotFreshness.watch($('snapshotNotice'));
 const number = (value) => Number(value) || 0;
 const changeOf = (item) => number(item && (item.change24h ?? item.change));
 const symbolOf = (item) => String((item && (item.symbol || item.pair)) || '—').replace('-USDT','');
@@ -224,10 +227,9 @@ function compact(value) {
 function change(value) { return sign(value) + value.toFixed(2) + '%'; }
 function escapeHtml(value) { return String(value).replace(/[&<>'"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c])); }
 function formatTime(value) {
-  if (!value) return '时间未知';
-  const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return '时间未知';
-  return date.toLocaleString('zh-CN', {timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'});
+  const time = snapshotFreshness.parseTime(value);
+  if (time === null) return '时间未知';
+  return new Date(time).toLocaleString('zh-CN', {timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'});
 }
 function renderLeader(item, label) {
   const c = changeOf(item);
@@ -275,6 +277,7 @@ async function loadBoard() {
     const btc = d.btc || {};
     const eth = d.eth || {};
     $('dataStatus').textContent = `数据更新时间：${formatTime(d.timestamp)} · 监控 ${total} 个交易对`;
+    boardSnapshot.update(d.timestamp);
     $('leaders').innerHTML = renderLeader(btc, 'BTC 现价') + renderLeader(eth, 'ETH 现价');
     $('snapshotTags').innerHTML = `<span class="tag">24h成交 ${compact(d.totalVolume)}</span><span class="tag">上涨 ${number(d.upCount)} / 下跌 ${number(d.downCount)}</span><span class="tag">${d.sentiment === 'bullish' ? '市场偏强' : d.sentiment === 'bearish' ? '市场偏弱' : '市场中性'}</span>`;
     renderRisk(d, breadth);
@@ -291,6 +294,7 @@ async function loadBoard() {
   } catch (error) {
     console.error(error);
     $('dataStatus').textContent = '行情快照暂时不可用，请稍后刷新';
+    boardSnapshot.onFailure();
     document.querySelectorAll('.loading').forEach((el) => { el.textContent = '数据加载失败'; el.className = 'error'; });
   }
 }

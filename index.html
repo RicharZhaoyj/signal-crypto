@@ -155,6 +155,7 @@ footer a{color:#667eea;text-decoration:none}
 <h1>📡 Signal 加密分析</h1>
 <p class="subtitle">智能识别异动品种与横盘启动机会 · 定时快照，非实时</p>
 <div class="update-time" id="updateTime">⏰ 最后快照：2026-12-05 08:11:13（UTC+08:00）</div>
+<p id="snapshotNotice" role="status" style="color:#f4c84a;margin:8px 0;font-size:.9rem" data-snapshot-timestamp="2026-12-05T00:11:13.834282+00:00">定时快照，并非实时行情；请核对上方快照时间。</p>
 <a href="/market-board?utm_source=signal&utm_medium=homepage&utm_campaign=market_board"
    data-growth-placement="homepage_market_board"
    style="display:flex;align-items:center;justify-content:center;gap:14px;max-width:760px;margin:16px auto 0;padding:13px 18px;border:1px solid rgba(29,214,243,.35);border-radius:10px;background:linear-gradient(100deg,rgba(13,54,74,.55),rgba(42,33,67,.55));color:#dcecff;text-decoration:none;transition:transform .2s,border-color .2s"
@@ -736,7 +737,10 @@ footer a{color:#667eea;text-decoration:none}
 </footer>
 </div>
 
+<script src="/assets/snapshot-freshness.js"></script>
 <script>
+const homeSnapshot = snapshotFreshness.watch(document.getElementById('snapshotNotice'));
+
 function toNum(val) {
   if (val == null) return 0;
   if (typeof val === 'number') return val;
@@ -750,9 +754,9 @@ function formatSnapshotTime(value) {
   if (!/(Z|[+-]\d{2}:\d{2})$/.test(value)) {
     return value.slice(0, 19).replace('T', ' ') + '（源时间未标时区，待核实）';
   }
-  const timestamp = new Date(value);
-  if (!Number.isFinite(timestamp.getTime())) return '待核实（源时间缺失或无效）';
-  return timestamp.toLocaleString('zh-CN', {
+  const time = snapshotFreshness.parseTime(value);
+  if (time === null) return '待核实（源时间缺失或无效）';
+  return new Date(time).toLocaleString('zh-CN', {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
     hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
   }) + '（UTC+08:00）';
@@ -768,6 +772,7 @@ async function loadData() {
     const d = await res.json();
     
     updateEl.textContent = `⏰ 最后快照：${formatSnapshotTime(d.timestamp)}`;
+    homeSnapshot.update(d.timestamp);
 
     safeRender(() => renderTopCoins(d));
     safeRender(() => renderOverview(d));
@@ -777,13 +782,7 @@ async function loadData() {
 
   } catch (e) {
     console.error('数据加载失败:', e);
-    updateEl.innerHTML = '⏰ 数据加载失败';
-    const msg = '<div class="error">数据正在更新中，请稍后刷新</div>';
-    document.getElementById('topCoins').innerHTML = msg;
-    document.getElementById('overview').innerHTML = msg;
-    document.getElementById('volatileTable').innerHTML = `<tr><td colspan="5" class="error">更新中...</td></tr>`;
-    document.getElementById('sidewaysTable').innerHTML = `<tr><td colspan="6" class="error">更新中...</td></tr>`;
-    document.getElementById('volumeTable').innerHTML = `<tr><td colspan="5" class="error">更新中...</td></tr>`;
+    homeSnapshot.onFailure();
   }
 }
 
