@@ -156,6 +156,17 @@ def format_snapshot_time(value):
         return "待核实（源时间缺失或无效）"
 
 
+def machine_snapshot_time(value):
+    """Give the browser a safe ISO timestamp only if the source recorded a timezone."""
+    if not isinstance(value, str):
+        return ""
+    try:
+        ts = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return ts.isoformat() if ts.utcoffset() is not None else ""
+    except ValueError:
+        return ""
+
+
 def render_html(market_data):
     def fmt_price(p):
         if p >= 1000:
@@ -283,6 +294,10 @@ def inject_data_into_html(market_data):
             f'<!-- SSR_DATA_VOLUME --><div class="table-wrap"><table><thead><tr><th>#</th><th>币种</th><th>价格</th><th>24h涨跌</th><th>24h成交</th></tr></thead><tbody id="volumeTable">{rendered["volume"]}</tbody></table></div><!-- /SSR_DATA_VOLUME -->', html, flags=re.DOTALL)
         html = re.sub(r'<div class="update-time" id="updateTime">.*?</div>',
             f'<div class="update-time" id="updateTime">{rendered["update_time"]}</div>', html, flags=re.DOTALL)
+
+        snapshot_timestamp = machine_snapshot_time(market_data.get("timestamp"))
+        html = re.sub(r'(id="snapshotNotice"[^>]*data-snapshot-timestamp=")[^"]*(")',
+            lambda match: match[1] + snapshot_timestamp + match[2], html, count=1)
 
         with open("index.html", "w", encoding="utf-8") as f:
             f.write(html)
