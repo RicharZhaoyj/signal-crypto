@@ -2091,10 +2091,16 @@
 
   <!-- daily-pages-start -->
   <url>
-    <loc>https://signal.link.cn/daily/2026-09-11</loc>
+    <loc>https://signal.link.cn/daily/</loc>
     <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://signal.link.cn/feed.xml</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://signal.link.cn/daily/2026-09-12</loc>
@@ -2626,6 +2632,12 @@
   </url>
   <url>
     <loc>https://signal.link.cn/daily/2026-12-09</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://signal.link.cn/daily/2026-12-10</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
