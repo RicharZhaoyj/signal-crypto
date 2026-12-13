@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 每日异动汇总页面生成器
-每日 0:00 CST 自动生成前一日快照页
+按北京时间归档前一日的已采集快照
 URL: signal.link.cn/daily/{YYYY-MM-DD}
 
 页面内容：
@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import subprocess
 import urllib.request
 import urllib.parse
 from datetime import datetime, timedelta, timezone
@@ -28,6 +29,7 @@ BITGET_REF = "https://partner.bitget.ninja/bg/GD38XZ"
 BINANCE_REF = "https://www.binance.com/"
 INDEXNOW_KEY = "signalcrypto2026indexnow"
 DAILY_DIR_NAME = "daily"
+BEIJING = timezone(timedelta(hours=8))
 RETENTION_DAYS = 90  # 保留最近90天的日报页面
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -37,6 +39,45 @@ DAILY_DATA_DIR = os.path.join(BASE_DIR, "daily_data")  # 每日数据快照目�
 
 
 # ── 工具函数 ──
+def beijing_time(value):
+    """Only a timestamp with a known offset can identify a Beijing calendar day."""
+    if not isinstance(value, str):
+        return None
+    try:
+        stamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return stamp.astimezone(BEIJING) if stamp.tzinfo else None
+    except (ValueError, OverflowError):
+        return None
+
+
+def snapshot_time(data):
+    if not isinstance(data, dict) or not isinstance(data.get("totalPairs"), int) or data["totalPairs"] <= 0:
+        return None
+    return beijing_time(data.get("timestamp"))
+
+
+def find_snapshot(date_str):
+    """The workflow has already refreshed data.json. Read the committed samples."""
+    archived = load_daily_snapshot(date_str)
+    stamp = snapshot_time(archived)
+    if stamp and stamp.date().isoformat() == date_str:
+        return archived
+
+    revisions = subprocess.check_output(
+        ["git", "log", "-64", "--format=%H", "--", "data.json"], cwd=BASE_DIR, text=True
+    )
+    for revision in revisions.splitlines():
+        raw = subprocess.check_output(["git", "show", f"{revision}:data.json"], cwd=BASE_DIR)
+        try:
+            sample = json.loads(raw)
+        except ValueError:
+            continue
+        stamp = snapshot_time(sample)
+        if stamp and stamp.date().isoformat() == date_str:
+            return sample
+    return None
+
+
 def fmt_price(p):
     if p is None:
         return "N/A"
@@ -97,7 +138,8 @@ def add_to_daily_index(date_str, summary):
     index["dates"].append({
         "date": date_str,
         "url": f"{SITE_URL}/daily/{date_str}",
-        "generated_at": datetime.now().isoformat(),
+        "generated_at": datetime.now(BEIJING).isoformat(timespec="seconds"),
+        "snapshot_at": summary["snapshot_at"],
         "volatile_count": summary.get("volatile_count", 0),
         "sideways_count": summary.get("sideways_count", 0),
         "top_symbol": summary.get("top_symbol", ""),
@@ -115,6 +157,10 @@ def add_to_daily_index(date_str, summary):
 def generate_daily_html(date_str, market_data, prev_date, next_date):
     """生成每日异动汇总页面 HTML"""
     date_obj = datetime.strptime(date_str, "%Y-%m-%d")
+    sampled = snapshot_time(market_data)
+    if not sampled or sampled.date() != date_obj.date():
+        raise ValueError(f"{date_str} 日报缺少同日、带时区的快照")
+    generated = datetime.now(BEIJING).isoformat(timespec="seconds")
     date_display = date_obj.strftime("%Y年%m月%d日")
     weekday_cn = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"][date_obj.weekday()]
 
@@ -140,10 +186,10 @@ def generate_daily_html(date_str, market_data, prev_date, next_date):
         top_sym = get_symbol_name(top_volatile["symbol"])
         top_change = top_volatile["change"]
         direction = "上涨" if top_change >= 0 else "下跌"
-        top_summary = f"当日最大异动：{top_sym} {direction} {abs(top_change):.2f}%。"
+        top_summary = f"采样时最大异动：{top_sym} {direction} {abs(top_change):.2f}%。"
 
     page_title = f"{date_display} 加密货币异动日报 | Signal"
-    meta_desc = f"{date_display}（{weekday_cn}）加密货币市场异动汇总：{len(volatile)}个异动品种、{len(sideways)}个横盘关注、成交额{fmt_volume(total_volume)}。{top_summary}Signal.link.cn 每日自动生成。"
+    meta_desc = f"{date_display}（{weekday_cn}）加密货币市场异动汇总：{len(volatile)}个异动品种、{len(sideways)}个横盘关注、成交额{fmt_volume(total_volume)}。{top_summary}采样于 {sampled:%H:%M:%S}（UTC+08:00）。"
 
     # 模块1: 异动 Top 10 表格
     volatile_rows = ""
@@ -161,7 +207,7 @@ def generate_daily_html(date_str, market_data, prev_date, next_date):
 
     volatile_section = f"""
 <div class="section">
-  <h2>⚡ 当日异动 Top {len(volatile)} 排行榜</h2>
+  <h2>⚡ 快照异动 Top {len(volatile)} 排行榜</h2>
   <p class="section-desc">24小时涨跌幅超过 5% 的品种，按绝对涨跌幅排序</p>
   <div class="table-wrap">
     <table>
@@ -171,7 +217,7 @@ def generate_daily_html(date_str, market_data, prev_date, next_date):
   </div>
 </div>""" if volatile else """
 <div class="section">
-  <h2>⚡ 当日异动 Top 10 排行榜</h2>
+  <h2>⚡ 快照异动 Top 10 排行榜</h2>
   <p class="empty">当日无明显异动品种（涨跌幅均未超过 5%）</p>
 </div>"""
 
@@ -259,8 +305,8 @@ def generate_daily_html(date_str, market_data, prev_date, next_date):
         "@type": "NewsArticle",
         "headline": f"{date_display} 加密货币异动日报",
         "description": meta_desc,
-        "datePublished": f"{date_str}T00:00:00+08:00",
-        "dateModified": datetime.now().strftime("%Y-%m-%dT%H:%M:%S+08:00"),
+        "datePublished": generated,
+        "dateModified": generated,
         "author": {
             "@type": "Organization",
             "name": "Signal.link.cn",
@@ -339,7 +385,7 @@ def generate_daily_html(date_str, market_data, prev_date, next_date):
 <meta property="og:site_name" content="Signal 加密货币分析">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="{SITE_URL}/og-image.jpg">
-<meta property="article:published_time" content="{date_str}T00:00:00+08:00">
+<meta property="article:published_time" content="{generated}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{page_title}">
 <meta name="twitter:description" content="{meta_desc}">
@@ -406,13 +452,13 @@ footer .links{{margin-bottom:20px;display:flex;flex-wrap:wrap;gap:10px;justify-c
 <header>
   <div class="daily-badge">📡 每日异动日报 · Daily Signal Report</div>
   <h1>{date_display} 加密货币异动汇总</h1>
-  <div class="daily-date">{weekday_cn} · 数据快照</div>
+  <div class="daily-date">{weekday_cn} · 采样时间 {sampled:%Y-%m-%d %H:%M:%S}（UTC+08:00）</div>
   <div class="daily-meta">由 Signal.link.cn 自动生成 · 数据来源 OKX</div>
 </header>
 
 <div class="hero-cards">
-  {btc_card}
-  {eth_card}
+{btc_card}
+{eth_card}
 </div>
 
 <div class="section">
@@ -431,7 +477,7 @@ footer .links{{margin-bottom:20px;display:flex;flex-wrap:wrap;gap:10px;justify-c
 {nav_section}
 
 <div class="disclaimer">
-  ⚠️ 风险提示：以上数据来自 OKX 交易所公开 API，仅供参考，不构成投资建议。加密货币投资有重大风险，请充分了解风险后谨慎决策。本页面为当日数据快照，最新定时快照及更新时间请查看首页。
+  ⚠️ 风险提示：以上数据来自 OKX 交易所公开 API，仅供参考，不构成投资建议。加密货币投资有重大风险，请充分了解风险后谨慎决策。涨跌幅为采样时点往前 24 小时的变化，不代表自然日收盘表现。最新快照请查看首页。
 </div>
 
 <footer>
@@ -460,13 +506,11 @@ footer .links{{margin-bottom:20px;display:flex;flex-wrap:wrap;gap:10px;justify-c
 def generate_for_date(date_str, market_data=None, prev_date=None, next_date=None):
     """为指定日期生成日报页面"""
     if market_data is None:
-        data_path = os.path.join(BASE_DIR, "data.json")
-        if os.path.exists(data_path):
-            with open(data_path, "r", encoding="utf-8") as f:
-                market_data = json.load(f)
-        else:
-            print(f"data.json 不存在，无法生成 {date_str} 的日报")
-            return False
+        market_data = find_snapshot(date_str)
+    sampled = snapshot_time(market_data)
+    if not sampled or sampled.date().isoformat() != date_str:
+        print(f"{date_str} 缺少同日、带时区的行情，跳过生成")
+        return False
 
     os.makedirs(DAILY_DIR, exist_ok=True)
 
@@ -482,6 +526,7 @@ def generate_for_date(date_str, market_data=None, prev_date=None, next_date=None
     top_change = volatile[0].get("change", 0) if volatile else 0
 
     summary = {
+        "snapshot_at": sampled.isoformat(timespec="seconds"),
         "volatile_count": len(volatile),
         "sideways_count": len(sideways),
         "top_symbol": top_sym,
@@ -489,6 +534,7 @@ def generate_for_date(date_str, market_data=None, prev_date=None, next_date=None
         "sentiment": market_data.get("sentiment", "neutral"),
     }
 
+    save_daily_snapshot(date_str, market_data)
     add_to_daily_index(date_str, summary)
     print(f"已生成日报页面: /daily/{date_str} (异动 {len(volatile)} | 横盘 {len(sideways)})")
     return True
@@ -538,7 +584,7 @@ def update_sitemap_daily(dates):
 
         content = content.replace('</urlset>', '')
 
-        now = datetime.now().strftime("%Y-%m-%d")
+        now = datetime.now(BEIJING).strftime("%Y-%m-%d")
         daily_block = "\n  <!-- daily-pages-start -->\n"
         # 日报汇总页
         daily_block += f"  <url>\n    <loc>{SITE_URL}/daily/</loc>\n    <lastmod>{now}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>\n"
@@ -658,19 +704,20 @@ def generate_rss_feed():
             c = item["change"]
             direction = "上涨" if c >= 0 else "下跌"
             coin_items.append({
-                "title": f"{sym} 24h{direction}{abs(c):.2f}% - 实时行情分析",
+                "title": f"{sym} 24h{direction}{abs(c):.2f}% - 定时行情快照",
                 "url": f"{SITE_URL}/coin/{sym}",
-                "desc": f"{sym}币当前价格 ${fmt_price(item['price'])}，24h涨跌 {get_change_text(c)}，成交额 {fmt_volume(item['volume'])}。查看{sym}实时行情、历史异动、交易返佣。",
+                "desc": f"{sym}币采样价格 ${fmt_price(item['price'])}，24h涨跌 {get_change_text(c)}，成交额 {fmt_volume(item['volume'])}。查看{sym}行情快照、历史异动、交易返佣。",
                 "date": market_data.get("timestamp", ""),
             })
 
-    now_rfc = datetime.now().strftime("%a, %d %b %Y %H:%M:%S +0800")
+    now_rfc = datetime.now(BEIJING).strftime("%a, %d %b %Y %H:%M:%S +0800")
 
     items_xml = ""
     # 日报条目
     for d in dates:
-        date_obj = datetime.strptime(d["date"], "%Y-%m-%d")
-        pub_date = date_obj.strftime("%a, %d %b %Y 08:00:00 +0800")
+        published = beijing_time(d.get("generated_at"))
+        pub_date = (f"            <pubDate>{published.strftime('%a, %d %b %Y %H:%M:%S +0800')}</pubDate>"
+                    if published else "")
         top_sym = d.get("top_symbol", "")
         top_change = d.get("top_change", 0)
         direction = "上涨" if top_change >= 0 else "下跌"
@@ -686,7 +733,7 @@ def generate_rss_feed():
             <link>{d['url']}</link>
             <guid isPermaLink="true">{d['url']}</guid>
             <description>{desc}</description>
-            <pubDate>{pub_date}</pubDate>
+{pub_date}
         </item>"""
 
     # 币种条目
@@ -694,7 +741,9 @@ def generate_rss_feed():
         pub_date = now_rfc
         if item["date"]:
             try:
-                dt = datetime.fromisoformat(item["date"])
+                dt = beijing_time(item["date"])
+                if dt is None:
+                    continue
                 pub_date = dt.strftime("%a, %d %b %Y %H:%M:%S +0800")
             except Exception:
                 pass
@@ -712,7 +761,7 @@ def generate_rss_feed():
     <channel>
         <title>Signal 加密货币分析 - 异动日报</title>
         <link>{SITE_URL}/</link>
-        <description>加密货币市场异动监控、每日行情日报、横盘启动关注、实时价格分析</description>
+        <description>加密货币市场异动监控、每日行情日报、横盘启动关注、定时价格快照</description>
         <language>zh-CN</language>
         <lastBuildDate>{now_rfc}</lastBuildDate>
         <atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml" />
@@ -737,7 +786,7 @@ def generate_daily_index_page():
     # 按日期倒序（最新在前）
     dates_sorted = sorted(dates, key=lambda x: x["date"], reverse=True)
 
-    now_str = datetime.now().strftime("%Y-%m-%d %H:%M")
+    now_str = datetime.now(BEIJING).strftime("%Y-%m-%d %H:%M")
 
     # 构建日报列表行
     rows_html = ""
@@ -779,7 +828,7 @@ def generate_daily_index_page():
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>每日异动日报汇总 | Signal 加密货币分析</title>
-<meta name="description" content="Signal 加密货币每日异动日报汇总页，包含每日市场异动排行榜、横盘启动关注列表、成交量变化分析。每日 0:00 自动生成前一日的市场快照。">
+<meta name="description" content="Signal 加密货币每日异动日报汇总页，包含每日市场异动排行榜、横盘启动关注列表、成交量变化分析。按北京时间归档有可用快照的日期。">
 <meta name="keywords" content="加密货币日报,每日异动汇总,币圈日报,crypto daily report,异动排行榜,横盘启动">
 <link rel="canonical" href="{SITE_URL}/daily/">
 <meta property="og:type" content="website">
@@ -823,7 +872,7 @@ tr:hover td{{background:rgba(102,126,234,.06)}}
 <div class="container">
 <header>
 <h1>📰 每日异动日报汇总</h1>
-<p class="subtitle">每日 0:00 自动生成前一日加密货币市场异动快照 · 数据来源 OKX</p>
+<p class="subtitle">按北京时间归档市场快照 · 数据来源 OKX</p>
 <div class="breadcrumb"><a href="/">首页</a> / 每日异动日报</div>
 </header>
 
@@ -891,7 +940,7 @@ def update_homepage_recent_section(dates):
         section_block = f"""
 <div class="section" id="daily-reports">
   <h2>📰 最近 7 天异动日报</h2>
-  <p style="color:#888;font-size:.85em;margin-bottom:18px">每日 0:00 自动生成前一日的市场异动快照，可点击查看历史行情</p>
+  <p style="color:#888;font-size:.85em;margin-bottom:18px">按北京时间归档市场快照，点击日期查看采样时的行情</p>
   <div class="daily-links">
 {links_html}  </div>
 </div>
@@ -927,7 +976,7 @@ def cleanup_old_pages():
     if not os.path.exists(DAILY_DIR):
         return []
 
-    cutoff = datetime.now() - timedelta(days=RETENTION_DAYS)
+    cutoff = datetime.now(BEIJING) - timedelta(days=RETENTION_DAYS)
     cutoff_str = cutoff.strftime("%Y-%m-%d")
     removed = []
 
@@ -957,16 +1006,7 @@ def cleanup_old_pages():
 
 def backfill_missing_days(days=7):
     """批量补全最近 N 天缺失的日报页面"""
-    cst_tz = timezone(timedelta(hours=8))
-    now_cst = datetime.now(cst_tz)
-
-    data_path = os.path.join(BASE_DIR, "data.json")
-    if not os.path.exists(data_path):
-        print("data.json 不存在")
-        return
-
-    with open(data_path, "r", encoding="utf-8") as f:
-        market_data = json.load(f)
+    now_cst = datetime.now(BEIJING)
 
     existing_dates = set(get_existing_dates())
     generated = []
@@ -977,9 +1017,10 @@ def backfill_missing_days(days=7):
         if date_str in existing_dates:
             continue
 
-        # 尝试加载该日期的快照，没有就用当前 data.json
-        snapshot = load_daily_snapshot(date_str)
-        data = snapshot if snapshot else market_data
+        data = find_snapshot(date_str)
+        if data is None:
+            print(f"{date_str} 无同日快照，跳过补全")
+            continue
 
         all_dates = sorted(set(existing_dates | {date_str}))
         try:
@@ -1007,15 +1048,14 @@ def backfill_missing_days(days=7):
 
 
 def main():
-    """主入口：生成"前一日"快照（用于 GitHub Actions 0:00 CST 定时触发）"""
+    """以实际运行日的北京时间计算前一天。"""
     # 命令行参数: --backfill N 批量补全最近N天
     if len(sys.argv) > 1 and sys.argv[1] == "--backfill":
         days = int(sys.argv[2]) if len(sys.argv) > 2 else 7
         backfill_missing_days(days)
         return
 
-    cst_tz = timezone(timedelta(hours=8))
-    now_cst = datetime.now(cst_tz)
+    now_cst = datetime.now(BEIJING)
     yesterday_cst = now_cst - timedelta(days=1)
     target_date = yesterday_cst.strftime("%Y-%m-%d")
 
@@ -1023,18 +1063,10 @@ def main():
     print(f"当前北京时间: {now_cst.strftime('%Y-%m-%d %H:%M:%S')}")
     print(f"目标日期（前一日）: {target_date}")
 
-    data_path = os.path.join(BASE_DIR, "data.json")
-    if not os.path.exists(data_path):
-        print("data.json 不存在，请先运行 generate_data.py")
-        return
-
-    with open(data_path, "r", encoding="utf-8") as f:
-        market_data = json.load(f)
-
-    print(f"加载市场数据: {market_data.get('totalPairs', 0)} 交易对, 时间戳: {market_data.get('timestamp', 'unknown')}")
-
-    # 保存数据快照
-    save_daily_snapshot(target_date, market_data)
+    market_data = find_snapshot(target_date)
+    if market_data is None:
+        raise SystemExit(f"{target_date} 没有可核实的同日快照，未生成日报")
+    print(f"采样时间: {market_data['timestamp']}")
 
     existing_dates = get_existing_dates()
     all_dates = sorted(set(existing_dates + [target_date]))
@@ -1047,8 +1079,7 @@ def main():
 
     success = generate_for_date(target_date, market_data, prev_date, next_date)
     if not success:
-        print(f"生成 {target_date} 日报失败")
-        return
+        raise SystemExit(f"生成 {target_date} 日报失败")
 
     removed = cleanup_old_pages()
     final_dates = [d for d in all_dates if d not in removed]
