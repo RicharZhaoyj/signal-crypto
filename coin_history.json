@@ -4,14 +4,6 @@
     "first_seen": "2026-08-10",
     "records": [
       {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.000488,
-        "change": -15.58,
-        "volume": 487564.4232788,
-        "type": "volatile"
-      },
-      {
         "date": "2026-12-05",
         "time": "07:40",
         "price": 0.000371,
@@ -26,9 +18,19 @@
         "change": -28.35,
         "volume": 842889.9028589,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.000389,
+        "change": -4.96,
+        "volume": 189913.9558843,
+        "type": "sideways",
+        "vola_7d": 11.07,
+        "position_7d": 5.4
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ACE": {
     "symbol": "ACE",
@@ -291,36 +293,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PUMP": {
     "symbol": "PUMP",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.002975,
-        "change": -15.29,
-        "volume": 6666822.896257,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.002864,
-        "change": -18.29,
-        "volume": 6889606.011243,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.002843,
-        "change": -17.33,
-        "volume": 8166114.279292,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -402,7 +380,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PARTI": {
     "symbol": "PARTI",
@@ -529,7 +507,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "YB": {
     "symbol": "YB",
@@ -640,28 +618,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "RE": {
     "symbol": "RE",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.23531,
-        "change": -10.22,
-        "volume": 358672.8043175,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.21832,
-        "change": -13.99,
-        "volume": 350324.0513163,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-26",
         "time": "00:08",
@@ -795,20 +757,12 @@
         "position_7d": 18.1
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SLX": {
     "symbol": "SLX",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.03767,
-        "change": 12.95,
-        "volume": 1385324.2821089,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-16",
         "time": "06:50",
@@ -914,7 +868,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SCR": {
     "symbol": "SCR",
@@ -945,28 +899,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PYTH": {
     "symbol": "PYTH",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.0542,
-        "change": -15.69,
-        "volume": 896029.02692861,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.05322,
-        "change": -17.12,
-        "volume": 1090392.19561515,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-22",
         "time": "19:35",
@@ -984,7 +922,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "AGLD": {
     "symbol": "AGLD",
@@ -1229,7 +1167,7 @@
         "position_7d": 3.8
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SAND": {
     "symbol": "SAND",
@@ -1386,7 +1324,7 @@
         "position_7d": 14.9
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "NMR": {
     "symbol": "NMR",
@@ -1783,28 +1721,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "TIA": {
     "symbol": "TIA",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.3724,
-        "change": -10.09,
-        "volume": 2240001.91506774,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.3672,
-        "change": -12.38,
-        "volume": 2161029.54077135,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-22",
         "time": "11:59",
@@ -1822,7 +1744,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "APE": {
     "symbol": "APE",
@@ -1933,22 +1855,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "LINEA": {
     "symbol": "LINEA",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.001877,
-        "change": -8.04,
-        "volume": 280001.9546218,
-        "type": "volatile",
-        "vola_7d": 14.57,
-        "position_7d": 3.7
-      },
       {
         "date": "2026-11-29",
         "time": "22:37",
@@ -2028,7 +1940,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "STRK": {
     "symbol": "STRK",
@@ -2307,34 +2219,22 @@
         "change": -6.56,
         "volume": 3366002.450704652,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.04201,
+        "change": 8.67,
+        "volume": 12096589.411738206,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZKJ": {
     "symbol": "ZKJ",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.0044,
-        "change": -1.83,
-        "volume": 15631.6236168164,
-        "type": "sideways",
-        "vola_7d": 14.58,
-        "position_7d": 9.0
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.004371,
-        "change": -3.42,
-        "volume": 14363.3940051952,
-        "type": "sideways",
-        "vola_7d": 14.58,
-        "position_7d": 4.4
-      },
       {
         "date": "2026-11-15",
         "time": "09:55",
@@ -2552,7 +2452,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "DOT": {
     "symbol": "DOT",
@@ -2669,7 +2569,7 @@
         "position_7d": 28.4
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ARB": {
     "symbol": "ARB",
@@ -2750,7 +2650,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "GRAM": {
     "symbol": "GRAM",
@@ -2911,54 +2811,24 @@
         "type": "sideways",
         "vola_7d": 9.81,
         "position_7d": 47.1
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.731,
+        "change": -5.76,
+        "volume": 3794827.1914345,
+        "type": "volatile",
+        "vola_7d": 10.75,
+        "position_7d": 15.8
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BTC": {
     "symbol": "BTC",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 67290.5,
-        "change": -1.7,
-        "volume": 881009630.3317603,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 66926.9,
-        "change": -4.04,
-        "volume": 688848576.0645013,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 65678.5,
-        "change": -4.81,
-        "volume": 785234215.5788978,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 65434.1,
-        "change": -5.04,
-        "volume": 791634140.5268453,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 63418.2,
-        "change": -7.39,
-        "volume": 983268430.334288,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -3894,54 +3764,22 @@
         "change": -1.54,
         "volume": 286083436.0727662,
         "type": "topVolume"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 45633.2,
+        "change": -4.14,
+        "volume": 465503413.2627802,
+        "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ETH": {
     "symbol": "ETH",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 1905.99,
-        "change": -0.91,
-        "volume": 284618468.5364334,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 1895.55,
-        "change": -4.02,
-        "volume": 234658299.31089512,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 1835.3,
-        "change": -5.76,
-        "volume": 321417658.9737404,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 1820.78,
-        "change": -6.5,
-        "volume": 326385562.5507233,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 1741.54,
-        "change": -9.9,
-        "volume": 467074082.00406027,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -4877,54 +4715,22 @@
         "change": -1.01,
         "volume": 225710551.66091394,
         "type": "topVolume"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 1389.66,
+        "change": -5.64,
+        "volume": 156181938.44932136,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SOL": {
     "symbol": "SOL",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 75.94,
-        "change": -3.97,
-        "volume": 80367982.95914477,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 75.69,
-        "change": -7.67,
-        "volume": 73863383.5362023,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 72.44,
-        "change": -9.66,
-        "volume": 105749360.23781566,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 71.53,
-        "change": -10.82,
-        "volume": 110580018.55659164,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 68.99,
-        "change": -11.71,
-        "volume": 135007866.25574848,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -5860,54 +5666,22 @@
         "change": -0.42,
         "volume": 30825760.69387467,
         "type": "topVolume"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 55.71,
+        "change": -3.08,
+        "volume": 46088626.42246496,
+        "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "USDC": {
     "symbol": "USDC",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 1.00081,
-        "change": 0.0,
-        "volume": 246463739.174571,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 1.00059,
-        "change": -0.02,
-        "volume": 221962078.59034178,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 1.00062,
-        "change": -0.01,
-        "volume": 224684914.0364933,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 1.00053,
-        "change": -0.02,
-        "volume": 223233901.28563607,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 1.00042,
-        "change": -0.04,
-        "volume": 252596114.31170082,
-        "type": "topVolume"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -6843,54 +6617,22 @@
         "change": 0.02,
         "volume": 64300687.910261035,
         "type": "topVolume"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 1.0007,
+        "change": 0.01,
+        "volume": 159763738.93199232,
+        "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "DOGE": {
     "symbol": "DOGE",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.06324,
-        "change": -1.37,
-        "volume": 29783584.385859564,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.06269,
-        "change": -5.6,
-        "volume": 25479955.943292055,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.06008,
-        "change": -8.4,
-        "volume": 34707567.50390039,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.05883,
-        "change": -10.14,
-        "volume": 36591356.79857663,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.05591,
-        "change": -13.21,
-        "volume": 49830871.30352741,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -7602,54 +7344,22 @@
         "change": -1.72,
         "volume": 10323958.70295806,
         "type": "topVolume"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.04573,
+        "change": -4.67,
+        "volume": 12547773.108282017,
+        "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XRP": {
     "symbol": "XRP",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.9987,
-        "change": -1.93,
-        "volume": 43572121.32878583,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.9963,
-        "change": -4.08,
-        "volume": 40518444.33269688,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.9565,
-        "change": -6.56,
-        "volume": 54072136.38859472,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.9356,
-        "change": -8.83,
-        "volume": 57593270.4971368,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.8961,
-        "change": -11.43,
-        "volume": 79388070.36846524,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -8537,54 +8247,22 @@
         "change": -0.52,
         "volume": 10973019.921807822,
         "type": "topVolume"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.7487,
+        "change": -4.94,
+        "volume": 20311194.55802631,
+        "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZEC": {
     "symbol": "ZEC",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 924.14,
-        "change": -0.98,
-        "volume": 56789649.532569,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 891.86,
-        "change": -8.97,
-        "volume": 51280056.2978956,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 858.16,
-        "change": -10.0,
-        "volume": 50291131.466541,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 831.42,
-        "change": -13.02,
-        "volume": 50881527.4642034,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 836.91,
-        "change": -9.94,
-        "volume": 57812280.9679007,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -9520,9 +9198,17 @@
         "change": -1.05,
         "volume": 14983914.301336,
         "type": "topVolume"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 630.57,
+        "change": -12.65,
+        "volume": 35800544.9268352,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PIXEL": {
     "symbol": "PIXEL",
@@ -9629,36 +9315,12 @@
         "position_7d": 19.7
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PENGU": {
     "symbol": "PENGU",
     "first_seen": "2026-08-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.005075,
-        "change": -17.61,
-        "volume": 3671683.555802,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.004782,
-        "change": -22.26,
-        "volume": 4205926.997092,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.004671,
-        "change": -23.24,
-        "volume": 4744758.708161,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -9684,7 +9346,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ASP": {
     "symbol": "ASP",
@@ -9859,7 +9521,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ROBO": {
     "symbol": "ROBO",
@@ -9938,7 +9600,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "AEON": {
     "symbol": "AEON",
@@ -10057,7 +9719,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MOVE": {
     "symbol": "MOVE",
@@ -10258,52 +9920,12 @@
         "position_7d": 22.5
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CHZ": {
     "symbol": "CHZ",
     "first_seen": "2026-08-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.01061,
-        "change": 0.38,
-        "volume": 253782.26323901894,
-        "type": "sideways",
-        "vola_7d": 11.12,
-        "position_7d": 23.5
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.01032,
-        "change": -4.8,
-        "volume": 225231.91346276662,
-        "type": "sideways",
-        "vola_7d": 11.99,
-        "position_7d": 4.9
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.00991,
-        "change": -8.83,
-        "volume": 313715.8159164017,
-        "type": "volatile",
-        "vola_7d": 14.39,
-        "position_7d": 2.8
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.00969,
-        "change": -10.44,
-        "volume": 328181.50403491186,
-        "type": "volatile",
-        "vola_7d": 16.75,
-        "position_7d": 0.6
-      },
       {
         "date": "2026-11-20",
         "time": "22:35",
@@ -10635,7 +10257,7 @@
         "position_7d": 34.7
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "OMI": {
     "symbol": "OMI",
@@ -10946,36 +10568,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CARDS": {
     "symbol": "CARDS",
     "first_seen": "2026-08-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.1679,
-        "change": -18.14,
-        "volume": 1799587.883372,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.1642,
-        "change": -19.9,
-        "volume": 1925380.429982,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.1626,
-        "change": -18.33,
-        "volume": 2014644.073162,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "02:38",
@@ -11017,7 +10615,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CFG": {
     "symbol": "CFG",
@@ -11118,9 +10716,17 @@
         "change": 10.23,
         "volume": 113565.53163708792,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.05808,
+        "change": 23.89,
+        "volume": 588451.9679829472,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "LAT": {
     "symbol": "LAT",
@@ -11217,20 +10823,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XAMD": {
     "symbol": "XAMD",
     "first_seen": "2026-08-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 524.94,
-        "change": -8.35,
-        "volume": 991527.04563035,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-19",
         "time": "23:50",
@@ -11410,7 +11008,7 @@
         "position_7d": 0.5
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "IOST": {
     "symbol": "IOST",
@@ -11525,24 +11123,24 @@
         "type": "sideways",
         "vola_7d": 13.18,
         "position_7d": 31.9
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.000496,
+        "change": -4.01,
+        "volume": 25030.888142154297,
+        "type": "sideways",
+        "vola_7d": 10.22,
+        "position_7d": 31.8
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ENS": {
     "symbol": "ENS",
     "first_seen": "2026-08-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 4.102,
-        "change": -6.54,
-        "volume": 279348.682166048,
-        "type": "volatile",
-        "vola_7d": 13.13,
-        "position_7d": 5.2
-      },
       {
         "date": "2026-11-25",
         "time": "19:13",
@@ -11714,32 +11312,12 @@
         "position_7d": 26.1
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ETC": {
     "symbol": "ETC",
     "first_seen": "2026-08-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 6.371,
-        "change": -1.32,
-        "volume": 1069886.52632105,
-        "type": "sideways",
-        "vola_7d": 12.33,
-        "position_7d": 18.4
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 6.283,
-        "change": -5.39,
-        "volume": 1072808.189131965,
-        "type": "volatile",
-        "vola_7d": 12.33,
-        "position_7d": 7.3
-      },
       {
         "date": "2026-11-28",
         "time": "20:35",
@@ -11921,7 +11499,7 @@
         "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "LPT": {
     "symbol": "LPT",
@@ -12066,28 +11644,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CHIP": {
     "symbol": "CHIP",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.02703,
-        "change": -15.77,
-        "volume": 321559.9229617,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.02552,
-        "change": -19.52,
-        "volume": 502488.1418669,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -12145,7 +11707,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCH": {
     "symbol": "XCH",
@@ -12224,62 +11786,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "KNC": {
     "symbol": "KNC",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.10283,
-        "change": 0.85,
-        "volume": 3615.04648183756,
-        "type": "sideways",
-        "vola_7d": 7.42,
-        "position_7d": 46.9
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.10145,
-        "change": -3.17,
-        "volume": 5584.84458636572,
-        "type": "sideways",
-        "vola_7d": 7.42,
-        "position_7d": 28.2
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.09694,
-        "change": -6.64,
-        "volume": 6783.14766082936,
-        "type": "volatile",
-        "vola_7d": 10.64,
-        "position_7d": 8.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.09533,
-        "change": -8.53,
-        "volume": 6926.61598474782,
-        "type": "volatile",
-        "vola_7d": 11.49,
-        "position_7d": 0.0
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.09299,
-        "change": -10.58,
-        "volume": 7435.37600769086,
-        "type": "volatile",
-        "vola_7d": 16.54,
-        "position_7d": 11.9
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -12799,9 +12311,19 @@
         "type": "volatile",
         "vola_7d": 21.8,
         "position_7d": 12.0
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.07936,
+        "change": -3.37,
+        "volume": 1610.88870652574,
+        "type": "sideways",
+        "vola_7d": 5.02,
+        "position_7d": 0.0
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "IRYS": {
     "symbol": "IRYS",
@@ -12936,7 +12458,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "TRB": {
     "symbol": "TRB",
@@ -13011,22 +12533,24 @@
         "type": "sideways",
         "vola_7d": 13.39,
         "position_7d": 15.3
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 11.68,
+        "change": -2.34,
+        "volume": 560767.12597522,
+        "type": "sideways",
+        "vola_7d": 8.83,
+        "position_7d": 11.8
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MMT": {
     "symbol": "MMT",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.1006,
-        "change": -14.24,
-        "volume": 527439.337953,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-17",
         "time": "11:09",
@@ -13332,42 +12856,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "GMX": {
     "symbol": "GMX",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 7.346,
-        "change": -5.18,
-        "volume": 60733.2515278,
-        "type": "volatile",
-        "vola_7d": 12.39,
-        "position_7d": 27.0
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 7.246,
-        "change": -6.27,
-        "volume": 60918.1807182,
-        "type": "volatile",
-        "vola_7d": 12.39,
-        "position_7d": 17.3
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 7.045,
-        "change": -8.59,
-        "volume": 85612.8194678,
-        "type": "volatile",
-        "vola_7d": 15.3,
-        "position_7d": 10.9
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -13679,44 +13173,12 @@
         "position_7d": 2.3
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "HUMA": {
     "symbol": "HUMA",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.00759,
-        "change": -11.33,
-        "volume": 480390.504683,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.00725,
-        "change": -10.6,
-        "volume": 280093.62558,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.0068,
-        "change": -14.03,
-        "volume": 283374.762981,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.00652,
-        "change": -17.36,
-        "volume": 273159.774424,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "17:07",
@@ -13854,7 +13316,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PHA": {
     "symbol": "PHA",
@@ -13917,7 +13379,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MON": {
     "symbol": "MON",
@@ -14036,7 +13498,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "FOGO": {
     "symbol": "FOGO",
@@ -14107,7 +13569,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MERL": {
     "symbol": "MERL",
@@ -14154,7 +13616,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BNT": {
     "symbol": "BNT",
@@ -14509,9 +13971,19 @@
         "type": "sideways",
         "vola_7d": 9.11,
         "position_7d": 37.2
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.1783,
+        "change": -4.91,
+        "volume": 613.4632677322,
+        "type": "sideways",
+        "vola_7d": 10.21,
+        "position_7d": 0.0
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "KITE": {
     "symbol": "KITE",
@@ -14628,64 +14100,22 @@
         "change": -15.87,
         "volume": 3149675.551582,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.06364,
+        "change": -11.88,
+        "volume": 425574.890046,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "TRX": {
     "symbol": "TRX",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.31314,
-        "change": 0.61,
-        "volume": 5968926.320727841,
-        "type": "sideways",
-        "vola_7d": 3.4,
-        "position_7d": 25.4
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.31233,
-        "change": -0.41,
-        "volume": 5649384.213402077,
-        "type": "sideways",
-        "vola_7d": 3.4,
-        "position_7d": 17.3
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.30825,
-        "change": -1.71,
-        "volume": 8832924.505133908,
-        "type": "sideways",
-        "vola_7d": 4.59,
-        "position_7d": 10.8
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.30792,
-        "change": -1.7,
-        "volume": 8929961.871369781,
-        "type": "sideways",
-        "vola_7d": 4.59,
-        "position_7d": 8.5
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.30609,
-        "change": -1.99,
-        "volume": 10174330.085725797,
-        "type": "sideways",
-        "vola_7d": 4.85,
-        "position_7d": 0.7
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -15557,7 +14987,7 @@
         "position_7d": 42.1
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XLITE": {
     "symbol": "XLITE",
@@ -15580,7 +15010,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XASTS": {
     "symbol": "XASTS",
@@ -15873,28 +15303,12 @@
         "position_7d": 12.2
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSOXL": {
     "symbol": "XSOXL",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 56.11,
-        "change": -11.4,
-        "volume": 7758362.7721541,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 55.85,
-        "change": -13.85,
-        "volume": 5485397.372218,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-16",
         "time": "18:55",
@@ -16168,7 +15582,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BCH": {
     "symbol": "BCH",
@@ -16205,44 +15619,24 @@
         "change": 12.87,
         "volume": 6558510.84348009,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 182.21,
+        "change": -2.33,
+        "volume": 1038885.31139491,
+        "type": "sideways",
+        "vola_7d": 8.24,
+        "position_7d": 23.8
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "GAS": {
     "symbol": "GAS",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.9773,
-        "change": -5.23,
-        "volume": 86620.2147142607,
-        "type": "volatile",
-        "vola_7d": 13.08,
-        "position_7d": 1.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.944,
-        "change": -7.22,
-        "volume": 257439.1380398872,
-        "type": "volatile",
-        "vola_7d": 14.72,
-        "position_7d": 1.9
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.9271,
-        "change": -8.93,
-        "volume": 271253.6501778971,
-        "type": "volatile",
-        "vola_7d": 16.48,
-        "position_7d": 0.0
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -16608,9 +16002,19 @@
         "change": 9.64,
         "volume": 1243567.6410136428,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.8119,
+        "change": -5.93,
+        "volume": 74039.94670759,
+        "type": "volatile",
+        "vola_7d": 8.22,
+        "position_7d": 2.3
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MET": {
     "symbol": "MET",
@@ -16737,7 +16141,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "AAVE": {
     "symbol": "AAVE",
@@ -16904,7 +16308,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ASTR": {
     "symbol": "ASTR",
@@ -17199,7 +16603,7 @@
         "position_7d": 0.0
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CRV": {
     "symbol": "CRV",
@@ -17214,7 +16618,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "RAY": {
     "symbol": "RAY",
@@ -17261,7 +16665,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BASED": {
     "symbol": "BASED",
@@ -17324,52 +16728,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "HYPE": {
     "symbol": "HYPE",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 69.844,
-        "change": -1.57,
-        "volume": 43133699.0947966,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 68.159,
-        "change": -8.6,
-        "volume": 37573120.5199474,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 65.561,
-        "change": -10.19,
-        "volume": 51616220.2925701,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 64.181,
-        "change": -11.71,
-        "volume": 52169335.9483243,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 62.505,
-        "change": -13.12,
-        "volume": 71117216.9822707,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -18305,9 +17669,17 @@
         "change": 1.13,
         "volume": 14202059.8133721,
         "type": "topVolume"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 60.305,
+        "change": -1.76,
+        "volume": 23491264.9639817,
+        "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XUSAR": {
     "symbol": "XUSAR",
@@ -18380,24 +17752,22 @@
         "change": 11.02,
         "volume": 19867.3561007,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 5.422,
+        "change": -16.53,
+        "volume": 89595.7507891,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SEI": {
     "symbol": "SEI",
     "first_seen": "2026-08-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.04202,
-        "change": -0.38,
-        "volume": 400776.0203908,
-        "type": "sideways",
-        "vola_7d": 11.75,
-        "position_7d": 18.8
-      },
       {
         "date": "2026-11-26",
         "time": "10:51",
@@ -18431,7 +17801,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XMRVL": {
     "symbol": "XMRVL",
@@ -18688,7 +18058,7 @@
         "position_7d": 20.0
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "LIT": {
     "symbol": "LIT",
@@ -18863,28 +18233,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "APT": {
     "symbol": "APT",
     "first_seen": "2026-08-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.4567,
-        "change": -15.88,
-        "volume": 2216268.24331576,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.4355,
-        "change": -18.34,
-        "volume": 2903919.00519258,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -18944,62 +18298,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XAUT": {
     "symbol": "XAUT",
     "first_seen": "2026-08-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 3866.0,
-        "change": -0.57,
-        "volume": 11776590.1626158,
-        "type": "sideways",
-        "vola_7d": 7.24,
-        "position_7d": 5.2
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 3864.5,
-        "change": -0.42,
-        "volume": 6561347.4196263,
-        "type": "sideways",
-        "vola_7d": 7.24,
-        "position_7d": 4.7
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 3830.0,
-        "change": -1.13,
-        "volume": 10995067.5987615,
-        "type": "sideways",
-        "vola_7d": 8.55,
-        "position_7d": 7.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 3822.6,
-        "change": -1.31,
-        "volume": 11283084.4721448,
-        "type": "sideways",
-        "vola_7d": 8.55,
-        "position_7d": 4.8
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 3793.9,
-        "change": -2.17,
-        "volume": 17413983.981462,
-        "type": "sideways",
-        "vola_7d": 9.68,
-        "position_7d": 8.0
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -19637,9 +18941,19 @@
         "type": "sideways",
         "vola_7d": 5.58,
         "position_7d": 19.0
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 3661.8,
+        "change": -1.41,
+        "volume": 6235827.1256023,
+        "type": "sideways",
+        "vola_7d": 5.58,
+        "position_7d": 16.6
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "EDGE": {
     "symbol": "EDGE",
@@ -19734,36 +19048,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SOPH": {
     "symbol": "SOPH",
     "first_seen": "2026-08-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.002246,
-        "change": 26.54,
-        "volume": 3967514.013535,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.002114,
-        "change": 23.05,
-        "volume": 4125045.0269588,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.002181,
-        "change": 22.73,
-        "volume": 4212299.203477,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -19997,52 +19287,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PEPE": {
     "symbol": "PEPE",
     "first_seen": "2026-08-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 4e-06,
-        "change": -6.27,
-        "volume": 25881043.797857247,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 4e-06,
-        "change": -6.91,
-        "volume": 18558535.078559276,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 4e-06,
-        "change": -11.9,
-        "volume": 29419231.318752106,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 4e-06,
-        "change": -12.59,
-        "volume": 29779469.520338763,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 4e-06,
-        "change": -14.87,
-        "volume": 31206554.25872014,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -20236,7 +19486,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "NAVX": {
     "symbol": "NAVX",
@@ -20363,7 +19613,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MEGA": {
     "symbol": "MEGA",
@@ -20450,7 +19700,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "NIGHT": {
     "symbol": "NIGHT",
@@ -20569,7 +19819,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SAHARA": {
     "symbol": "SAHARA",
@@ -20648,20 +19898,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XNVDA": {
     "symbol": "XNVDA",
     "first_seen": "2026-08-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 162.04,
-        "change": -4.34,
-        "volume": 15451534.8492461,
-        "type": "topVolume"
-      },
       {
         "date": "2026-11-16",
         "time": "18:55",
@@ -21129,7 +20371,7 @@
         "position_7d": 13.8
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZAMA": {
     "symbol": "ZAMA",
@@ -21296,7 +20538,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BIGTIME": {
     "symbol": "BIGTIME",
@@ -21423,30 +20665,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BONK": {
     "symbol": "BONK",
     "first_seen": "2026-08-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 3e-06,
-        "change": 0.15,
-        "volume": 495776.907816356,
-        "type": "sideways",
-        "vola_7d": 12.48,
-        "position_7d": 24.9
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 2e-06,
-        "change": -17.22,
-        "volume": 1024893.357403065,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-26",
         "time": "00:08",
@@ -21566,38 +20790,24 @@
         "type": "sideways",
         "vola_7d": 7.91,
         "position_7d": 37.5
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 2e-06,
+        "change": -5.36,
+        "volume": 290518.712540429,
+        "type": "volatile",
+        "vola_7d": 10.95,
+        "position_7d": 5.7
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BERA": {
     "symbol": "BERA",
     "first_seen": "2026-08-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.1265,
-        "change": 27.26,
-        "volume": 3480706.4822049,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.0912,
-        "change": -17.09,
-        "volume": 4205287.9627389,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.0906,
-        "change": -20.67,
-        "volume": 4212468.9135469,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -21695,7 +20905,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "LSK": {
     "symbol": "LSK",
@@ -21710,28 +20920,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "OFC": {
     "symbol": "OFC",
     "first_seen": "2026-08-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.00418,
-        "change": -14.59,
-        "volume": 173591.3707471,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.004108,
-        "change": -16.62,
-        "volume": 185339.5548572,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -21869,7 +21063,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XONDS": {
     "symbol": "XONDS",
@@ -22184,20 +21378,12 @@
         "position_7d": 29.0
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "INJ": {
     "symbol": "INJ",
     "first_seen": "2026-08-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 8.21,
-        "change": 12.59,
-        "volume": 5528033.4565141,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -22239,7 +21425,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ONE": {
     "symbol": "ONE",
@@ -22302,44 +21488,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "UNI": {
     "symbol": "UNI",
     "first_seen": "2026-08-12",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 5.388,
-        "change": -10.26,
-        "volume": 12560195.763879642,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 4.938,
-        "change": -15.65,
-        "volume": 17701896.75619816,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 4.831,
-        "change": -16.98,
-        "volume": 18108110.974167664,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 4.715,
-        "change": -17.93,
-        "volume": 21732168.21991902,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -22429,7 +21583,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XDELL": {
     "symbol": "XDELL",
@@ -22584,7 +21738,7 @@
         "position_7d": 22.0
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "LDO": {
     "symbol": "LDO",
@@ -22731,36 +21885,12 @@
         "position_7d": 16.5
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BAT": {
     "symbol": "BAT",
     "first_seen": "2026-08-13",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.10563,
-        "change": -12.52,
-        "volume": 1069793.8481201753,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.10242,
-        "change": -12.33,
-        "volume": 802688.6846263711,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.09412,
-        "change": -17.08,
-        "volume": 1244553.922002644,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "09:55",
@@ -22778,28 +21908,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XNBIS": {
     "symbol": "XNBIS",
     "first_seen": "2026-08-13",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 113.45,
-        "change": -9.52,
-        "volume": 616120.0118388,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 112.63,
-        "change": -10.64,
-        "volume": 526286.5197693,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-19",
         "time": "23:50",
@@ -22817,7 +21931,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "DOS": {
     "symbol": "DOS",
@@ -23016,28 +22130,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ETHFI": {
     "symbol": "ETHFI",
     "first_seen": "2026-08-13",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.4971,
-        "change": -14.07,
-        "volume": 1738777.74285858,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.4884,
-        "change": -15.5,
-        "volume": 1762748.98511632,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-19",
         "time": "08:46",
@@ -23111,7 +22209,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCBRS": {
     "symbol": "XCBRS",
@@ -23166,7 +22264,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZBCN": {
     "symbol": "ZBCN",
@@ -23237,28 +22335,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BARD": {
     "symbol": "BARD",
     "first_seen": "2026-08-14",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.1245,
-        "change": -22.04,
-        "volume": 2390178.437733,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.1144,
-        "change": -19.27,
-        "volume": 1515557.527853,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -23476,7 +22558,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZRO": {
     "symbol": "ZRO",
@@ -23555,7 +22637,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "OL": {
     "symbol": "OL",
@@ -23730,7 +22812,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "NES": {
     "symbol": "NES",
@@ -24271,24 +23353,22 @@
         "change": 26.16,
         "volume": 1255649.086295,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.0939,
+        "change": -16.31,
+        "volume": 460953.650787,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MORPHO": {
     "symbol": "MORPHO",
     "first_seen": "2026-08-14",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 1.8999,
-        "change": -6.95,
-        "volume": 800190.4334702,
-        "type": "volatile",
-        "vola_7d": 12.86,
-        "position_7d": 6.6
-      },
       {
         "date": "2026-11-29",
         "time": "18:18",
@@ -24408,7 +23488,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "TRA": {
     "symbol": "TRA",
@@ -24585,32 +23665,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XHOOD": {
     "symbol": "XHOOD",
     "first_seen": "2026-08-14",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 74.55,
-        "change": -4.58,
-        "volume": 194000.0950281,
-        "type": "sideways",
-        "vola_7d": 15.79,
-        "position_7d": 1.3
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 74.12,
-        "change": -3.73,
-        "volume": 182670.9044324,
-        "type": "sideways",
-        "vola_7d": 17.48,
-        "position_7d": 6.2
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -24912,7 +23972,7 @@
         "position_7d": 25.6
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "LRC": {
     "symbol": "LRC",
@@ -24967,7 +24027,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "WET": {
     "symbol": "WET",
@@ -25158,7 +24218,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SONIC": {
     "symbol": "SONIC",
@@ -25269,7 +24329,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CORE": {
     "symbol": "CORE",
@@ -25316,7 +24376,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "FLUID": {
     "symbol": "FLUID",
@@ -25363,7 +24423,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PI": {
     "symbol": "PI",
@@ -25512,7 +24572,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XALAB": {
     "symbol": "XALAB",
@@ -25583,7 +24643,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCOHR": {
     "symbol": "XCOHR",
@@ -25630,7 +24690,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SPK": {
     "symbol": "SPK",
@@ -25661,7 +24721,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XBE": {
     "symbol": "XBE",
@@ -25700,28 +24760,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XBOT": {
     "symbol": "XBOT",
     "first_seen": "2026-08-18",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 17.5,
-        "change": -10.49,
-        "volume": 264049.996123,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 17.44,
-        "change": -11.43,
-        "volume": 227236.347296,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-16",
         "time": "08:35",
@@ -25861,42 +24905,12 @@
         "position_7d": 36.3
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XNOW": {
     "symbol": "XNOW",
     "first_seen": "2026-08-18",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 100.91,
-        "change": -1.49,
-        "volume": 1764.6312318,
-        "type": "sideways",
-        "vola_7d": 6.56,
-        "position_7d": 45.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 100.91,
-        "change": -1.7,
-        "volume": 1747.7871176,
-        "type": "sideways",
-        "vola_7d": 6.56,
-        "position_7d": 45.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 99.89,
-        "change": -1.85,
-        "volume": 314.6273085,
-        "type": "sideways",
-        "vola_7d": 6.56,
-        "position_7d": 29.7
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -26548,7 +25562,7 @@
         "position_7d": 0.5
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SENT": {
     "symbol": "SENT",
@@ -26617,9 +25631,17 @@
         "change": -10.16,
         "volume": 455765.465227,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.02178,
+        "change": -17.09,
+        "volume": 952149.447591,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSHAZ": {
     "symbol": "XSHAZ",
@@ -26776,9 +25798,17 @@
         "change": 11.62,
         "volume": 15476.1279586,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 22.62,
+        "change": -11.71,
+        "volume": 36797.6536537,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "VINE": {
     "symbol": "VINE",
@@ -27033,7 +26063,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "VELO": {
     "symbol": "VELO",
@@ -27144,7 +26174,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PROS": {
     "symbol": "PROS",
@@ -27295,7 +26325,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XLRCX": {
     "symbol": "XLRCX",
@@ -27762,62 +26792,12 @@
         "position_7d": 32.5
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "POR": {
     "symbol": "POR",
     "first_seen": "2026-08-19",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.06288,
-        "change": -1.26,
-        "volume": 10243.739318827,
-        "type": "sideways",
-        "vola_7d": 4.61,
-        "position_7d": 29.7
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.0628,
-        "change": -1.46,
-        "volume": 8666.428877337,
-        "type": "sideways",
-        "vola_7d": 4.61,
-        "position_7d": 26.9
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.06202,
-        "change": -0.97,
-        "volume": 6812.935653136,
-        "type": "sideways",
-        "vola_7d": 4.66,
-        "position_7d": 0.7
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.062,
-        "change": -0.99,
-        "volume": 6857.456093453,
-        "type": "sideways",
-        "vola_7d": 4.66,
-        "position_7d": 0.0
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.06023,
-        "change": -4.11,
-        "volume": 11883.181724395,
-        "type": "sideways",
-        "vola_7d": 7.74,
-        "position_7d": 0.0
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -28185,7 +27165,7 @@
         "position_7d": 40.1
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SD": {
     "symbol": "SD",
@@ -28276,7 +27256,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XTTWO": {
     "symbol": "XTTWO",
@@ -28733,20 +27713,12 @@
         "position_7d": 44.9
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ENA": {
     "symbol": "ENA",
     "first_seen": "2026-08-19",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.12628,
-        "change": -10.87,
-        "volume": 4205882.6228457,
-        "type": "volatile"
-      },
       {
         "date": "2026-12-09",
         "time": "00:58",
@@ -28772,7 +27744,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "S": {
     "symbol": "S",
@@ -28837,22 +27809,12 @@
         "position_7d": 22.9
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XRIVN": {
     "symbol": "XRIVN",
     "first_seen": "2026-08-20",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 11.91,
-        "change": -1.81,
-        "volume": 64.057273,
-        "type": "sideways",
-        "vola_7d": 18.3,
-        "position_7d": 0.0
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -28984,20 +27946,12 @@
         "position_7d": 2.4
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XPL": {
     "symbol": "XPL",
     "first_seen": "2026-08-21",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.04084,
-        "change": -18.48,
-        "volume": 3910225.1591865,
-        "type": "volatile"
-      },
       {
         "date": "2026-12-04",
         "time": "23:06",
@@ -29071,28 +28025,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "NEAR": {
     "symbol": "NEAR",
     "first_seen": "2026-08-24",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 3.401,
-        "change": 0.03,
-        "volume": 21936816.447944526,
-        "type": "topVolume"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 2.939,
-        "change": -14.21,
-        "volume": 25345707.87522741,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -29708,9 +28646,17 @@
         "change": -1.33,
         "volume": 9356743.784836065,
         "type": "topVolume"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 2.253,
+        "change": -10.17,
+        "volume": 12867450.62590606,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ATH": {
     "symbol": "ATH",
@@ -29743,7 +28689,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "JUP": {
     "symbol": "JUP",
@@ -29806,7 +28752,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XAPLD": {
     "symbol": "XAPLD",
@@ -29837,7 +28783,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BREV": {
     "symbol": "BREV",
@@ -29956,7 +28902,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SKY": {
     "symbol": "SKY",
@@ -30067,36 +29013,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CP": {
     "symbol": "CP",
     "first_seen": "2026-09-02",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.005475,
-        "change": -17.47,
-        "volume": 1421675.8850899,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.0053,
-        "change": -20.3,
-        "volume": 1501535.6555814,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.005282,
-        "change": -18.84,
-        "volume": 1758137.6156798,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -30250,7 +29172,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "WIN": {
     "symbol": "WIN",
@@ -30385,20 +29307,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCIEN": {
     "symbol": "XCIEN",
     "first_seen": "2026-09-04",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 272.28,
-        "change": -8.95,
-        "volume": 12398.6637398,
-        "type": "volatile"
-      },
       {
         "date": "2026-12-10",
         "time": "18:56",
@@ -30424,7 +29338,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XINTW": {
     "symbol": "XINTW",
@@ -30495,28 +29409,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSOXS": {
     "symbol": "XSOXS",
     "first_seen": "2026-09-08",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 52.7,
-        "change": 11.16,
-        "volume": 2141220.819933,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 53.11,
-        "change": 14.68,
-        "volume": 1633446.086429,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-17",
         "time": "00:08",
@@ -30780,9 +29678,17 @@
         "change": -16.66,
         "volume": 1648883.593104,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 52.31,
+        "change": 12.59,
+        "volume": 1702584.584797,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XDRAM": {
     "symbol": "XDRAM",
@@ -31127,30 +30033,24 @@
         "type": "volatile",
         "vola_7d": 12.31,
         "position_7d": 42.4
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 39.44,
+        "change": -3.59,
+        "volume": 83341.0405622,
+        "type": "sideways",
+        "vola_7d": 11.11,
+        "position_7d": 21.5
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XMVLL": {
     "symbol": "XMVLL",
     "first_seen": "2026-09-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 9.981,
-        "change": -11.07,
-        "volume": 21359.634916,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 9.955,
-        "change": -13.36,
-        "volume": 15458.3385239,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-16",
         "time": "18:55",
@@ -31320,7 +30220,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZIL": {
     "symbol": "ZIL",
@@ -31447,7 +30347,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XKORU": {
     "symbol": "XKORU",
@@ -31646,7 +30546,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BLUR": {
     "symbol": "BLUR",
@@ -31805,28 +30705,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSNXX": {
     "symbol": "XSNXX",
     "first_seen": "2026-09-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 3.428,
-        "change": -11.65,
-        "volume": 355961.8460592,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 3.422,
-        "change": -13.15,
-        "volume": 247333.4600895,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-17",
         "time": "00:08",
@@ -32108,7 +30992,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XMUU": {
     "symbol": "XMUU",
@@ -32323,7 +31207,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CVC": {
     "symbol": "CVC",
@@ -32346,52 +31230,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PONS": {
     "symbol": "PONS",
     "first_seen": "2026-09-16",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.1357,
-        "change": -11.07,
-        "volume": 5018766.279693,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.1267,
-        "change": -18.36,
-        "volume": 3964305.87692,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.1173,
-        "change": -17.51,
-        "volume": 4260707.389093,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.1157,
-        "change": -19.93,
-        "volume": 4284257.182545,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.1114,
-        "change": -22.37,
-        "volume": 4643421.196808,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -32673,7 +31517,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "VVV": {
     "symbol": "VVV",
@@ -32864,7 +31708,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "2Z": {
     "symbol": "2Z",
@@ -32887,7 +31731,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "WOO": {
     "symbol": "WOO",
@@ -32998,7 +31842,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CT": {
     "symbol": "CT",
@@ -33085,7 +31929,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XAAOI": {
     "symbol": "XAAOI",
@@ -33108,7 +31952,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ACT": {
     "symbol": "ACT",
@@ -33241,9 +32085,17 @@
         "change": 17.02,
         "volume": 989849.965553755,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.007126,
+        "change": -21.67,
+        "volume": 2103406.726560643,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MAGIC": {
     "symbol": "MAGIC",
@@ -33282,7 +32134,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "GRVT": {
     "symbol": "GRVT",
@@ -33393,28 +32245,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PROMPT": {
     "symbol": "PROMPT",
     "first_seen": "2026-10-06",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.01502,
-        "change": 16.52,
-        "volume": 412896.633926,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.01636,
-        "change": 17.61,
-        "volume": 562657.84209,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -33590,22 +32426,22 @@
         "change": 23.21,
         "volume": 1343709.139128,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.00836,
+        "change": -19.31,
+        "volume": 511273.415537,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XOUST": {
     "symbol": "XOUST",
     "first_seen": "2026-10-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 33.12,
-        "change": -8.33,
-        "volume": 4980.145845,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-26",
         "time": "20:09",
@@ -33853,7 +32689,7 @@
         "position_7d": 26.1
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XWEN": {
     "symbol": "XWEN",
@@ -34200,7 +33036,7 @@
         "position_7d": 22.6
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCRDO": {
     "symbol": "XCRDO",
@@ -34307,20 +33143,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XAEHR": {
     "symbol": "XAEHR",
     "first_seen": "2026-10-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 55.62,
-        "change": -10.12,
-        "volume": 4892.4798088,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-17",
         "time": "02:27",
@@ -34386,20 +33214,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CFX": {
     "symbol": "CFX",
     "first_seen": "2026-10-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.03269,
-        "change": -18.88,
-        "volume": 1425338.1770959974,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -34441,7 +33261,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "NEO": {
     "symbol": "NEO",
@@ -34748,7 +33568,7 @@
         "position_7d": 9.5
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XIREN": {
     "symbol": "XIREN",
@@ -34803,7 +33623,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SPACE": {
     "symbol": "SPACE",
@@ -35056,64 +33876,22 @@
         "change": -14.48,
         "volume": 207708.927197,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.003414,
+        "change": -11.19,
+        "volume": 143302.562125,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XPURR": {
     "symbol": "XPURR",
     "first_seen": "2026-10-13",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 8.471,
-        "change": -2.55,
-        "volume": 32949.7982167,
-        "type": "sideways",
-        "vola_7d": 11.51,
-        "position_7d": 23.8
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 8.36,
-        "change": -8.5,
-        "volume": 18641.9359191,
-        "type": "volatile",
-        "vola_7d": 11.51,
-        "position_7d": 12.1
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 8.077,
-        "change": -7.44,
-        "volume": 12618.3749419,
-        "type": "volatile",
-        "vola_7d": 13.83,
-        "position_7d": 0.0
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 8.001,
-        "change": -8.1,
-        "volume": 11318.5018645,
-        "type": "volatile",
-        "vola_7d": 14.93,
-        "position_7d": 0.0
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 7.754,
-        "change": -9.87,
-        "volume": 10849.3717136,
-        "type": "volatile",
-        "vola_7d": 19.17,
-        "position_7d": 2.6
-      },
       {
         "date": "2026-11-16",
         "time": "06:50",
@@ -35165,7 +33943,7 @@
         "position_7d": 12.4
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XQNT": {
     "symbol": "XQNT",
@@ -35252,7 +34030,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCRWV": {
     "symbol": "XCRWV",
@@ -35299,7 +34077,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XPENG": {
     "symbol": "XPENG",
@@ -35314,7 +34092,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XFLY": {
     "symbol": "XFLY",
@@ -35353,7 +34131,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XFLNC": {
     "symbol": "XFLNC",
@@ -35408,20 +34186,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XRAM": {
     "symbol": "XRAM",
     "first_seen": "2026-10-15",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 5.705,
-        "change": -9.16,
-        "volume": 20268.1138445,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-17",
         "time": "00:08",
@@ -35615,62 +34385,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XXBI": {
     "symbol": "XXBI",
     "first_seen": "2026-10-15",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 149.75,
-        "change": -2.03,
-        "volume": 1282.4493199,
-        "type": "sideways",
-        "vola_7d": 6.25,
-        "position_7d": 15.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 149.75,
-        "change": -2.03,
-        "volume": 896.7539737,
-        "type": "sideways",
-        "vola_7d": 6.25,
-        "position_7d": 15.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 149.52,
-        "change": 0.58,
-        "volume": 349.5909492,
-        "type": "sideways",
-        "vola_7d": 6.25,
-        "position_7d": 13.2
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 149.52,
-        "change": 0.58,
-        "volume": 349.5909492,
-        "type": "sideways",
-        "vola_7d": 6.25,
-        "position_7d": 13.2
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 149.52,
-        "change": -0.15,
-        "volume": 14.9925442,
-        "type": "sideways",
-        "vola_7d": 6.25,
-        "position_7d": 13.2
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -36320,9 +35040,19 @@
         "type": "sideways",
         "vola_7d": 3.99,
         "position_7d": 18.5
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 156.33,
+        "change": -0.14,
+        "volume": 163.073295,
+        "type": "sideways",
+        "vola_7d": 3.24,
+        "position_7d": 7.5
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XUVXY": {
     "symbol": "XUVXY",
@@ -36449,7 +35179,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XTTMI": {
     "symbol": "XTTMI",
@@ -36496,7 +35226,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSPCH": {
     "symbol": "XSPCH",
@@ -36559,7 +35289,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XTSLL": {
     "symbol": "XTSLL",
@@ -36598,7 +35328,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XLUNR": {
     "symbol": "XLUNR",
@@ -36621,7 +35351,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XOKTA": {
     "symbol": "XOKTA",
@@ -36716,7 +35446,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XGPRO": {
     "symbol": "XGPRO",
@@ -36755,7 +35485,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XPOET": {
     "symbol": "XPOET",
@@ -36786,7 +35516,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BICO": {
     "symbol": "BICO",
@@ -36889,7 +35619,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSNDK": {
     "symbol": "XSNDK",
@@ -36952,7 +35682,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "DOOD": {
     "symbol": "DOOD",
@@ -36983,32 +35713,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "T": {
     "symbol": "T",
     "first_seen": "2026-10-20",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.004325,
-        "change": -1.19,
-        "volume": 9545.3056427242,
-        "type": "sideways",
-        "vola_7d": 10.66,
-        "position_7d": 29.1
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.004196,
-        "change": -5.37,
-        "volume": 7713.9766084797,
-        "type": "volatile",
-        "vola_7d": 11.37,
-        "position_7d": 5.9
-      },
       {
         "date": "2026-11-22",
         "time": "11:59",
@@ -37150,42 +35860,12 @@
         "position_7d": 9.1
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSHLD": {
     "symbol": "XSHLD",
     "first_seen": "2026-10-21",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 59.17,
-        "change": -3.03,
-        "volume": 85.2781142,
-        "type": "sideways",
-        "vola_7d": 7.91,
-        "position_7d": 32.7
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 59.17,
-        "change": -2.89,
-        "volume": 40.9590779,
-        "type": "sideways",
-        "vola_7d": 7.91,
-        "position_7d": 32.7
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 59.09,
-        "change": -0.14,
-        "volume": 20.7837504,
-        "type": "sideways",
-        "vola_7d": 7.91,
-        "position_7d": 30.9
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -37775,9 +36455,19 @@
         "type": "sideways",
         "vola_7d": 4.52,
         "position_7d": 45.5
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 62.61,
+        "change": -0.3,
+        "volume": 341.2124499,
+        "type": "sideways",
+        "vola_7d": 4.52,
+        "position_7d": 34.1
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSIMO": {
     "symbol": "XSIMO",
@@ -37808,7 +36498,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XTSEM": {
     "symbol": "XTSEM",
@@ -37839,7 +36529,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XLYTE": {
     "symbol": "XLYTE",
@@ -37918,7 +36608,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCRWD": {
     "symbol": "XCRWD",
@@ -37965,7 +36655,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "AI": {
     "symbol": "AI",
@@ -38004,7 +36694,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "KAT": {
     "symbol": "KAT",
@@ -38067,7 +36757,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZORA": {
     "symbol": "ZORA",
@@ -38090,20 +36780,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BABY": {
     "symbol": "BABY",
     "first_seen": "2026-10-26",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.009038,
-        "change": -10.09,
-        "volume": 589341.996037,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-24",
         "time": "04:47",
@@ -38201,7 +36883,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SNT": {
     "symbol": "SNT",
@@ -38256,22 +36938,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XOKLO": {
     "symbol": "XOKLO",
     "first_seen": "2026-10-26",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 23.08,
-        "change": -1.45,
-        "volume": 1427.705128,
-        "type": "sideways",
-        "vola_7d": 17.5,
-        "position_7d": 4.2
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -38643,7 +37315,7 @@
         "position_7d": 17.2
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XINFQ": {
     "symbol": "XINFQ",
@@ -38698,7 +37370,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XBRKB": {
     "symbol": "XBRKB",
@@ -39263,9 +37935,19 @@
         "type": "sideways",
         "vola_7d": 3.24,
         "position_7d": 15.8
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 561.58,
+        "change": 0.12,
+        "volume": 10904.3873122,
+        "type": "sideways",
+        "vola_7d": 3.19,
+        "position_7d": 6.6
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XAXTI": {
     "symbol": "XAXTI",
@@ -39312,7 +37994,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XTEM": {
     "symbol": "XTEM",
@@ -39335,7 +38017,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CSPR": {
     "symbol": "CSPR",
@@ -39398,7 +38080,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XURNM": {
     "symbol": "XURNM",
@@ -39413,7 +38095,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XNET": {
     "symbol": "XNET",
@@ -39436,7 +38118,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XVICR": {
     "symbol": "XVICR",
@@ -39507,36 +38189,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "PROVE": {
     "symbol": "PROVE",
     "first_seen": "2026-10-31",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.154,
-        "change": -9.62,
-        "volume": 40544.5146074,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.1492,
-        "change": -13.61,
-        "volume": 46987.4316298,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.14,
-        "change": -17.11,
-        "volume": 54492.0650093,
-        "type": "volatile"
-      },
       {
         "date": "2026-12-07",
         "time": "13:17",
@@ -39546,32 +38204,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CELO": {
     "symbol": "CELO",
     "first_seen": "2026-10-31",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.06063,
-        "change": -8.94,
-        "volume": 138157.42028574576,
-        "type": "volatile",
-        "vola_7d": 12.67,
-        "position_7d": 4.5
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.05935,
-        "change": -11.14,
-        "volume": 147584.23611958232,
-        "type": "volatile",
-        "vola_7d": 14.46,
-        "position_7d": 0.0
-      },
       {
         "date": "2026-11-24",
         "time": "02:50",
@@ -39703,7 +38341,7 @@
         "position_7d": 16.6
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XFWDI": {
     "symbol": "XFWDI",
@@ -39734,7 +38372,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "TRUMP": {
     "symbol": "TRUMP",
@@ -39829,7 +38467,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XHUT": {
     "symbol": "XHUT",
@@ -39890,9 +38528,17 @@
         "change": -8.03,
         "volume": 972.8053938,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 54.08,
+        "change": -13.01,
+        "volume": 7507.3483483,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XMARA": {
     "symbol": "XMARA",
@@ -39931,7 +38577,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XRIOT": {
     "symbol": "XRIOT",
@@ -39954,7 +38600,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XRDW": {
     "symbol": "XRDW",
@@ -39969,7 +38615,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XOSCR": {
     "symbol": "XOSCR",
@@ -39984,7 +38630,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XARM": {
     "symbol": "XARM",
@@ -39999,7 +38645,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCGNX": {
     "symbol": "XCGNX",
@@ -40014,7 +38660,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSQQQ": {
     "symbol": "XSQQQ",
@@ -40029,7 +38675,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XIONQ": {
     "symbol": "XIONQ",
@@ -40068,7 +38714,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XGTLB": {
     "symbol": "XGTLB",
@@ -40107,7 +38753,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "DEGEN": {
     "symbol": "DEGEN",
@@ -40178,7 +38824,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "HMSTR": {
     "symbol": "HMSTR",
@@ -40225,7 +38871,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CATI": {
     "symbol": "CATI",
@@ -40280,7 +38926,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MENGO": {
     "symbol": "MENGO",
@@ -40423,7 +39069,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "NEIRO": {
     "symbol": "NEIRO",
@@ -40546,28 +39192,12 @@
         "position_7d": 23.4
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ASTER": {
     "symbol": "ASTER",
     "first_seen": "2026-11-09",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.5139,
-        "change": -21.7,
-        "volume": 4707120.8574239,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.4951,
-        "change": -23.32,
-        "volume": 6351803.5019477,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -40665,52 +39295,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XTESTA": {
     "symbol": "XTESTA",
     "first_seen": "2026-11-10",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 0.348,
-        "change": 92.27,
-        "volume": 2.75177,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.348,
-        "change": 92.27,
-        "volume": 2.75177,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.348,
-        "change": 92.27,
-        "volume": 2.75177,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.348,
-        "change": 92.27,
-        "volume": 2.75177,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 0.348,
-        "change": 92.27,
-        "volume": 2.75177,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -40856,7 +39446,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XNVDL": {
     "symbol": "XNVDL",
@@ -40999,7 +39589,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSKDD": {
     "symbol": "XSKDD",
@@ -41284,34 +39874,22 @@
         "change": -11.7,
         "volume": 32425.0053482,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 8.098,
+        "change": 12.86,
+        "volume": 90993.8384587,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XBIDU": {
     "symbol": "XBIDU",
     "first_seen": "2026-11-11",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 77.92,
-        "change": 0.05,
-        "volume": 4734.1186645,
-        "type": "sideways",
-        "vola_7d": 6.31,
-        "position_7d": 36.2
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 78.11,
-        "change": 0.21,
-        "volume": 4000.9905104,
-        "type": "sideways",
-        "vola_7d": 6.31,
-        "position_7d": 40.1
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -41883,7 +40461,7 @@
         "position_7d": 0.0
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSKUU": {
     "symbol": "XSKUU",
@@ -42152,9 +40730,17 @@
         "change": 12.62,
         "volume": 27040.1299639,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 10.14,
+        "change": -11.25,
+        "volume": 24809.2778814,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XMU": {
     "symbol": "XMU",
@@ -42169,7 +40755,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "AERO": {
     "symbol": "AERO",
@@ -42204,62 +40790,12 @@
         "position_7d": 38.0
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XADI": {
     "symbol": "XADI",
     "first_seen": "2026-11-12",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 396.69,
-        "change": -3.36,
-        "volume": 1764.6008093,
-        "type": "sideways",
-        "vola_7d": 4.67,
-        "position_7d": 1.2
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 396.69,
-        "change": -3.36,
-        "volume": 1764.6008093,
-        "type": "sideways",
-        "vola_7d": 4.67,
-        "position_7d": 1.2
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 396.69,
-        "change": -0.96,
-        "volume": 1023.4561283,
-        "type": "sideways",
-        "vola_7d": 4.67,
-        "position_7d": 1.2
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 396.69,
-        "change": -0.96,
-        "volume": 1023.4561283,
-        "type": "sideways",
-        "vola_7d": 4.67,
-        "position_7d": 1.2
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 396.69,
-        "change": 0.0,
-        "volume": 0.0,
-        "type": "sideways",
-        "vola_7d": 4.67,
-        "position_7d": 1.2
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -42973,9 +41509,19 @@
         "type": "volatile",
         "vola_7d": 7.19,
         "position_7d": 0.0
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 331.32,
+        "change": -1.8,
+        "volume": 737.1956122,
+        "type": "sideways",
+        "vola_7d": 6.88,
+        "position_7d": 29.0
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XZM": {
     "symbol": "XZM",
@@ -42998,36 +41544,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "AR": {
     "symbol": "AR",
     "first_seen": "2026-11-12",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 2.77,
-        "change": -10.99,
-        "volume": 565258.154028234,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 2.598,
-        "change": -13.83,
-        "volume": 857176.395242101,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 2.533,
-        "change": -16.21,
-        "volume": 885549.82529379,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-22",
         "time": "11:59",
@@ -43037,7 +41559,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XMSTR": {
     "symbol": "XMSTR",
@@ -43060,62 +41582,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XIBKR": {
     "symbol": "XIBKR",
     "first_seen": "2026-11-13",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 81.237,
-        "change": -0.38,
-        "volume": 1367.62498844,
-        "type": "sideways",
-        "vola_7d": 1.19,
-        "position_7d": 24.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 81.237,
-        "change": -0.08,
-        "volume": 642.14653911,
-        "type": "sideways",
-        "vola_7d": 1.19,
-        "position_7d": 24.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 81.237,
-        "change": -0.05,
-        "volume": 117.01936659,
-        "type": "sideways",
-        "vola_7d": 1.19,
-        "position_7d": 24.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 81.237,
-        "change": -0.05,
-        "volume": 117.01936659,
-        "type": "sideways",
-        "vola_7d": 1.19,
-        "position_7d": 24.6
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 81.237,
-        "change": -0.05,
-        "volume": 253.09331633,
-        "type": "sideways",
-        "vola_7d": 1.19,
-        "position_7d": 24.6
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -43787,44 +42259,12 @@
         "position_7d": 33.5
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "DOGS": {
     "symbol": "DOGS",
     "first_seen": "2026-11-14",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "06:18",
-        "price": 3e-05,
-        "change": -9.61,
-        "volume": 86198.92139576,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 2.7e-05,
-        "change": -13.72,
-        "volume": 126998.39819236,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 2.6e-05,
-        "change": -15.57,
-        "volume": 135006.21348914,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 2.5e-05,
-        "change": -17.46,
-        "volume": 153504.34279153,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "09:55",
@@ -43850,20 +42290,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "JOE": {
     "symbol": "JOE",
     "first_seen": "2026-11-14",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "13:47",
-        "price": 0.02324,
-        "change": -10.51,
-        "volume": 15290.51545660406,
-        "type": "volatile"
-      },
       {
         "date": "2026-12-12",
         "time": "08:08",
@@ -43929,43 +42361,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
-  },
-  "DYDX": {
-    "symbol": "DYDX",
-    "first_seen": "2026-11-14",
-    "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.07855,
-        "change": -13.78,
-        "volume": 974828.3780695383,
-        "type": "volatile"
-      }
-    ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "VIRTUAL": {
     "symbol": "VIRTUAL",
     "first_seen": "2026-11-14",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "19:09",
-        "price": 0.4518,
-        "change": -13.48,
-        "volume": 1134374.7642296,
-        "type": "volatile"
-      },
-      {
-        "date": "2026-11-14",
-        "time": "20:33",
-        "price": 0.4359,
-        "change": -16.4,
-        "volume": 1198439.5164965,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -43975,20 +42376,12 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ORDI": {
     "symbol": "ORDI",
     "first_seen": "2026-11-14",
     "records": [
-      {
-        "date": "2026-11-14",
-        "time": "22:58",
-        "price": 2.619,
-        "change": -17.12,
-        "volume": 2037353.8706296,
-        "type": "volatile"
-      },
       {
         "date": "2026-11-15",
         "time": "01:25",
@@ -43998,7 +42391,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "TAO": {
     "symbol": "TAO",
@@ -44013,7 +42406,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "AVAX": {
     "symbol": "AVAX",
@@ -44036,7 +42429,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "KAITO": {
     "symbol": "KAITO",
@@ -44107,7 +42500,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CC": {
     "symbol": "CC",
@@ -44130,7 +42523,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XEWT": {
     "symbol": "XEWT",
@@ -44153,7 +42546,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ALLO": {
     "symbol": "ALLO",
@@ -44256,7 +42649,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ICP": {
     "symbol": "ICP",
@@ -44287,7 +42680,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "RESOLV": {
     "symbol": "RESOLV",
@@ -44326,7 +42719,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "FLOW": {
     "symbol": "FLOW",
@@ -44341,7 +42734,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ORBS": {
     "symbol": "ORBS",
@@ -44364,7 +42757,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCRM": {
     "symbol": "XCRM",
@@ -44395,7 +42788,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XMP": {
     "symbol": "XMP",
@@ -44418,7 +42811,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XBWET": {
     "symbol": "XBWET",
@@ -44447,9 +42840,17 @@
         "change": -10.63,
         "volume": 47.57636608,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 536.37,
+        "change": -21.91,
+        "volume": 11291.85896145,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XPANW": {
     "symbol": "XPANW",
@@ -44504,7 +42905,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XUNH": {
     "symbol": "XUNH",
@@ -44535,7 +42936,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XCYPH": {
     "symbol": "XCYPH",
@@ -44732,9 +43133,17 @@
         "change": -11.69,
         "volume": 9245.6387108,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 9.2062,
+        "change": -14.41,
+        "volume": 3401.6800519,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XPDD": {
     "symbol": "XPDD",
@@ -44757,7 +43166,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XDP": {
     "symbol": "XDP",
@@ -44932,7 +43341,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSECZ": {
     "symbol": "XSECZ",
@@ -45025,7 +43434,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ARG": {
     "symbol": "ARG",
@@ -45264,7 +43673,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XMSTU": {
     "symbol": "XMSTU",
@@ -45525,9 +43934,17 @@
         "change": -14.08,
         "volume": 76901.845451,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 4.534,
+        "change": -12.45,
+        "volume": 84698.6146583,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XMINIMAX": {
     "symbol": "XMINIMAX",
@@ -45684,9 +44101,17 @@
         "change": -13.21,
         "volume": 38629.3309491,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 27.437,
+        "change": -14.05,
+        "volume": 65061.0933587,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "TNSR": {
     "symbol": "TNSR",
@@ -45749,7 +44174,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZENT": {
     "symbol": "ZENT",
@@ -45780,7 +44205,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SPURS": {
     "symbol": "SPURS",
@@ -45827,7 +44252,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "RENDER": {
     "symbol": "RENDER",
@@ -45842,7 +44267,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "JTO": {
     "symbol": "JTO",
@@ -45889,7 +44314,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XZHONGJI": {
     "symbol": "XZHONGJI",
@@ -45944,7 +44369,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSHEIN": {
     "symbol": "XSHEIN",
@@ -45959,7 +44384,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SSV": {
     "symbol": "SSV",
@@ -46054,7 +44479,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MOODENG": {
     "symbol": "MOODENG",
@@ -46085,7 +44510,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "WAXP": {
     "symbol": "WAXP",
@@ -46100,7 +44525,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MINA": {
     "symbol": "MINA",
@@ -46115,7 +44540,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "LAYER": {
     "symbol": "LAYER",
@@ -46138,7 +44563,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ME": {
     "symbol": "ME",
@@ -46225,7 +44650,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "AIXBT": {
     "symbol": "AIXBT",
@@ -46240,7 +44665,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZETA": {
     "symbol": "ZETA",
@@ -46495,7 +44920,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CTC": {
     "symbol": "CTC",
@@ -46526,7 +44951,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "WIF": {
     "symbol": "WIF",
@@ -46541,7 +44966,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "FET": {
     "symbol": "FET",
@@ -46580,7 +45005,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SUI": {
     "symbol": "SUI",
@@ -46603,7 +45028,7 @@
         "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "TEST14": {
     "symbol": "TEST14",
@@ -46642,7 +45067,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XKSTR": {
     "symbol": "XKSTR",
@@ -46681,7 +45106,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XEWZ": {
     "symbol": "XEWZ",
@@ -46696,7 +45121,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "TEST002": {
     "symbol": "TEST002",
@@ -46735,7 +45160,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "WLFI": {
     "symbol": "WLFI",
@@ -46926,7 +45351,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "RLUSD": {
     "symbol": "RLUSD",
@@ -47085,7 +45510,7 @@
         "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ZK": {
     "symbol": "ZK",
@@ -47172,7 +45597,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "DATA": {
     "symbol": "DATA",
@@ -47259,7 +45684,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "USD1": {
     "symbol": "USD1",
@@ -47290,7 +45715,7 @@
         "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ID": {
     "symbol": "ID",
@@ -47305,7 +45730,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "WCT": {
     "symbol": "WCT",
@@ -47328,7 +45753,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XANT": {
     "symbol": "XANT",
@@ -47351,7 +45776,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "QTUM": {
     "symbol": "QTUM",
@@ -47374,7 +45799,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "GALFT": {
     "symbol": "GALFT",
@@ -47397,7 +45822,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "MEME": {
     "symbol": "MEME",
@@ -47516,7 +45941,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ANIME": {
     "symbol": "ANIME",
@@ -47531,7 +45956,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "ALGO": {
     "symbol": "ALGO",
@@ -47642,7 +46067,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSNOW": {
     "symbol": "XSNOW",
@@ -47657,7 +46082,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "EIGEN": {
     "symbol": "EIGEN",
@@ -47672,7 +46097,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "G": {
     "symbol": "G",
@@ -47695,7 +46120,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "COMP": {
     "symbol": "COMP",
@@ -47734,7 +46159,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SUSHI": {
     "symbol": "SUSHI",
@@ -47749,7 +46174,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "BNB": {
     "symbol": "BNB",
@@ -47772,7 +46197,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "HBAR": {
     "symbol": "HBAR",
@@ -47803,7 +46228,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "IOTA": {
     "symbol": "IOTA",
@@ -47842,7 +46267,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "AEVO": {
     "symbol": "AEVO",
@@ -47881,7 +46306,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "W": {
     "symbol": "W",
@@ -47920,7 +46345,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "YGG": {
     "symbol": "YGG",
@@ -47935,7 +46360,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CAT": {
     "symbol": "CAT",
@@ -47950,7 +46375,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "GRASS": {
     "symbol": "GRASS",
@@ -47973,7 +46398,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XTSLA": {
     "symbol": "XTSLA",
@@ -47988,7 +46413,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XBB": {
     "symbol": "XBB",
@@ -48011,7 +46436,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XAPP": {
     "symbol": "XAPP",
@@ -48042,7 +46467,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "STRN": {
     "symbol": "STRN",
@@ -48191,9 +46616,17 @@
         "change": -15.07,
         "volume": 2255946.051075,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.06394,
+        "change": -12.6,
+        "volume": 1765203.38526,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "UMA": {
     "symbol": "UMA",
@@ -48240,7 +46673,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "SKL": {
     "symbol": "SKL",
@@ -48255,7 +46688,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XAMC": {
     "symbol": "XAMC",
@@ -48270,7 +46703,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XTWST": {
     "symbol": "XTWST",
@@ -48285,7 +46718,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XGME": {
     "symbol": "XGME",
@@ -48308,7 +46741,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "XSHOP": {
     "symbol": "XSHOP",
@@ -48339,7 +46772,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "LTC": {
     "symbol": "LTC",
@@ -48362,7 +46795,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "OKB": {
     "symbol": "OKB",
@@ -48441,7 +46874,7 @@
         "type": "topVolume"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "CITY": {
     "symbol": "CITY",
@@ -48488,7 +46921,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "FLR": {
     "symbol": "FLR",
@@ -48519,7 +46952,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "GOAT": {
     "symbol": "GOAT",
@@ -48550,7 +46983,7 @@
         "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "KAIA": {
     "symbol": "KAIA",
@@ -48587,8 +47020,16 @@
         "change": 24.48,
         "volume": 857093.8413563,
         "type": "volatile"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "01:10",
+        "price": 0.0256,
+        "change": -12.06,
+        "volume": 590828.595403,
+        "type": "volatile"
       }
     ],
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   }
 }
