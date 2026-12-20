@@ -1,268 +1,276 @@
 {
-  "timestamp": "2026-12-20T08:05:50.116236+00:00",
+  "timestamp": "2026-12-20T14:30:55.295423+00:00",
   "totalPairs": 503,
-  "upCount": 116,
-  "downCount": 366,
-  "totalVolume": 724621763.709185,
+  "upCount": 106,
+  "downCount": 375,
+  "totalVolume": 744496348.5408498,
   "sentiment": "bearish",
   "btc": {
-    "price": 46549.0,
-    "change24h": -1.57,
-    "volume": 215301215.56357098
+    "price": 46332.6,
+    "change24h": -1.97,
+    "volume": 234240699.54829878
   },
   "eth": {
-    "price": 1551.97,
-    "change24h": -1.69,
-    "volume": 133487913.54300068
+    "price": 1531.03,
+    "change24h": -2.05,
+    "volume": 138412688.81405076
   },
   "volatile": [
     {
+      "symbol": "MMT-USDT",
+      "price": 0.1375,
+      "change": -36.11,
+      "volume": 5773766.664844
+    },
+    {
       "symbol": "WOO-USDT",
-      "price": 0.00888,
-      "change": -29.91,
-      "volume": 1804435.6635364348
+      "price": 0.00868,
+      "change": -24.19,
+      "volume": 1229338.2531109713
     },
     {
       "symbol": "RESOLV-USDT",
-      "price": 0.01239,
-      "change": 29.06,
-      "volume": 2631433.76319
-    },
-    {
-      "symbol": "OL-USDT",
-      "price": 0.002274,
-      "change": 21.02,
-      "volume": 650124.8758999
-    },
-    {
-      "symbol": "TRA-USDT",
-      "price": 0.2193,
-      "change": 14.82,
-      "volume": 56497.4920770418
-    },
-    {
-      "symbol": "EIGEN-USDT",
-      "price": 0.08779,
-      "change": 14.12,
-      "volume": 981906.03394861
-    },
-    {
-      "symbol": "EGLD-USDT",
-      "price": 2.872,
-      "change": 13.97,
-      "volume": 487705.66368561
-    },
-    {
-      "symbol": "MMT-USDT",
-      "price": 0.1539,
-      "change": -13.78,
-      "volume": 9206942.514205
-    },
-    {
-      "symbol": "STRK-USDT",
-      "price": 0.05062,
-      "change": 11.06,
-      "volume": 8694213.02101335
-    },
-    {
-      "symbol": "CP-USDT",
-      "price": 0.004481,
-      "change": -10.13,
-      "volume": 747373.0599763
+      "price": 0.01157,
+      "change": 17.7,
+      "volume": 3348860.6673166
     },
     {
       "symbol": "PROS-USDT",
-      "price": 0.6131,
-      "change": 9.46,
-      "volume": 695775.6599687
+      "price": 0.6771,
+      "change": 15.06,
+      "volume": 2473979.6416093
     },
     {
-      "symbol": "GRVT-USDT",
-      "price": 0.1245,
-      "change": -8.38,
-      "volume": 300593.167741
+      "symbol": "TRA-USDT",
+      "price": 0.2154,
+      "change": 12.48,
+      "volume": 60273.1623884249
     },
     {
-      "symbol": "PROMPT-USDT",
-      "price": 0.00859,
-      "change": 8.32,
-      "volume": 435709.195376
+      "symbol": "VVV-USDT",
+      "price": 31.76,
+      "change": 12.07,
+      "volume": 2533414.755583
     },
     {
-      "symbol": "AERO-USDT",
-      "price": 0.419,
-      "change": 7.88,
-      "volume": 774232.72057
+      "symbol": "EGLD-USDT",
+      "price": 2.744,
+      "change": 9.45,
+      "volume": 521406.41757384
     },
     {
-      "symbol": "EDGE-USDT",
-      "price": 0.2075,
-      "change": 7.57,
-      "volume": 541858.3663525
+      "symbol": "PONS-USDT",
+      "price": 0.16441,
+      "change": 9.13,
+      "volume": 5173108.507529
+    },
+    {
+      "symbol": "NIGHT-USDT",
+      "price": 0.041621,
+      "change": 8.31,
+      "volume": 1019841.4354957
     },
     {
       "symbol": "BARD-USDT",
-      "price": 0.08669,
-      "change": 7.56,
-      "volume": 1332384.0200026
+      "price": 0.08919,
+      "change": 8.0,
+      "volume": 1461249.2512206
+    },
+    {
+      "symbol": "STRK-USDT",
+      "price": 0.04956,
+      "change": 7.79,
+      "volume": 10624461.651588522
     },
     {
       "symbol": "VELO-USDT",
-      "price": 0.001817,
-      "change": 7.32,
-      "volume": 299245.45939361013
+      "price": 0.00173,
+      "change": -7.68,
+      "volume": 176522.49410262532
     },
     {
-      "symbol": "LAT-USDT",
-      "price": 9.5e-05,
-      "change": -7.03,
-      "volume": 114446.01304474867
+      "symbol": "AEON-USDT",
+      "price": 0.01601,
+      "change": 7.67,
+      "volume": 311479.434923
     },
     {
-      "symbol": "CATI-USDT",
-      "price": 0.03313,
-      "change": -6.68,
-      "volume": 2924.9095512
+      "symbol": "PNUT-USDT",
+      "price": 0.00811,
+      "change": -7.21,
+      "volume": 62318.8749243
     },
     {
-      "symbol": "XDP-USDT",
-      "price": 0.010536,
-      "change": 6.57,
-      "volume": 352981.809623
+      "symbol": "MON-USDT",
+      "price": 0.008303,
+      "change": -6.58,
+      "volume": 1059325.6124838
     },
     {
-      "symbol": "W-USDT",
-      "price": 0.006563,
-      "change": -6.54,
-      "volume": 217935.0678544577
+      "symbol": "SKY-USDT",
+      "price": 0.04602,
+      "change": -6.44,
+      "volume": 838954.963992
+    },
+    {
+      "symbol": "ZETA-USDT",
+      "price": 0.02171,
+      "change": -6.26,
+      "volume": 259973.12051246
+    },
+    {
+      "symbol": "BIO-USDT",
+      "price": 0.01259,
+      "change": -6.18,
+      "volume": 168258.70710724
+    },
+    {
+      "symbol": "EDGE-USDT",
+      "price": 0.2081,
+      "change": 6.07,
+      "volume": 574128.8908869
+    },
+    {
+      "symbol": "EIGEN-USDT",
+      "price": 0.08635,
+      "change": 5.99,
+      "volume": 1376715.89023089
     }
   ],
   "sideways": [
     {
       "symbol": "XAUT-USDT",
-      "price": 3639.2,
+      "price": 3640.5,
       "change": -0.14,
-      "volume": 795439.28737,
+      "volume": 1009333.9118344,
       "vola_7d": 3.5,
-      "position_7d": 29.8
+      "position_7d": 30.8
     },
     {
-      "symbol": "XSHLD-USDT",
-      "price": 62.39,
-      "change": 0.0,
-      "volume": 0.0,
-      "vola_7d": 5.0,
-      "position_7d": 45.6
+      "symbol": "POR-USDT",
+      "price": 0.05213,
+      "change": -0.59,
+      "volume": 8013.707416901,
+      "vola_7d": 9.01,
+      "position_7d": 30.4
     },
     {
       "symbol": "XBIDU-USDT",
-      "price": 62.62,
-      "change": -0.1,
-      "volume": 9.9903948,
+      "price": 62.05,
+      "change": -1.01,
+      "volume": 169.3464583,
       "vola_7d": 9.36,
-      "position_7d": 36.3
+      "position_7d": 26.3
     },
     {
       "symbol": "ASTR-USDT",
       "price": 0.003454,
-      "change": -4.45,
-      "volume": 5379.90292111074,
+      "change": -3.65,
+      "volume": 6114.968677820823,
       "vola_7d": 10.54,
       "position_7d": 46.7
     },
     {
+      "symbol": "CHZ-USDT",
+      "price": 0.006587,
+      "change": -3.97,
+      "volume": 221261.2789392204,
+      "vola_7d": 10.67,
+      "position_7d": 46.6
+    },
+    {
       "symbol": "LPT-USDT",
-      "price": 0.7486,
-      "change": -4.41,
-      "volume": 73008.036204882,
+      "price": 0.768,
+      "change": -1.34,
+      "volume": 246489.1790497923,
       "vola_7d": 17.04,
-      "position_7d": 20.7
+      "position_7d": 36.0
     },
     {
       "symbol": "XTTWO-USDT",
-      "price": 210.98,
-      "change": 0.26,
-      "volume": 526.27157,
+      "price": 211.18,
+      "change": -0.08,
+      "volume": 194.7837852,
       "vola_7d": 18.25,
-      "position_7d": 37.2
+      "position_7d": 37.7
     },
     {
       "symbol": "YB-USDT",
-      "price": 0.05661,
-      "change": -6.41,
-      "volume": 70622.95929223,
-      "vola_7d": 18.75,
-      "position_7d": 5.8
+      "price": 0.0567,
+      "change": -3.78,
+      "volume": 83714.11591748,
+      "vola_7d": 19.11,
+      "position_7d": 8.2
     },
     {
       "symbol": "RE-USDT",
-      "price": 0.15181,
-      "change": -4.81,
-      "volume": 466250.1698962,
+      "price": 0.15059,
+      "change": -5.26,
+      "volume": 572878.9476884,
       "vola_7d": 20.43,
-      "position_7d": 20.9
+      "position_7d": 17.3
     }
   ],
   "topVolume": [
     {
       "symbol": "BTC-USDT",
-      "price": 46549.0,
-      "change": -1.57,
-      "volume": 215301215.56357098
+      "price": 46332.6,
+      "change": -1.97,
+      "volume": 234240699.54829878
     },
     {
       "symbol": "ETH-USDT",
-      "price": 1551.97,
-      "change": -1.69,
-      "volume": 133487913.54300068
-    },
-    {
-      "symbol": "USDC-USDT",
-      "price": 1.0006,
-      "change": 0.0,
-      "volume": 63476885.65235488
+      "price": 1531.03,
+      "change": -2.05,
+      "volume": 138412688.81405076
     },
     {
       "symbol": "SOL-USDT",
-      "price": 59.73,
-      "change": -0.93,
-      "volume": 41457668.79252764
+      "price": 60.13,
+      "change": -0.4,
+      "volume": 45762746.63405195
     },
     {
-      "symbol": "XRP-USDT",
-      "price": 0.7841,
-      "change": -1.82,
-      "volume": 16028021.107790882
+      "symbol": "USDC-USDT",
+      "price": 1.00068,
+      "change": 0.01,
+      "volume": 41627541.42148347
     },
     {
       "symbol": "ZEC-USDT",
-      "price": 668.53,
-      "change": -2.44,
-      "volume": 12959663.1864325
+      "price": 681.02,
+      "change": 2.44,
+      "volume": 19425847.3939329
     },
     {
-      "symbol": "PEPE-USDT",
-      "price": 4e-06,
-      "change": -3.3,
-      "volume": 12246968.103447808
+      "symbol": "XRP-USDT",
+      "price": 0.7824,
+      "change": -2.02,
+      "volume": 16218129.612350786
     },
     {
       "symbol": "DOGE-USDT",
-      "price": 0.04989,
-      "change": -0.36,
-      "volume": 11798252.32737243
+      "price": 0.04976,
+      "change": -0.48,
+      "volume": 13552919.555226764
     },
     {
       "symbol": "ENA-USDT",
-      "price": 0.12663,
-      "change": 2.0,
-      "volume": 11396957.6087414
+      "price": 0.12686,
+      "change": 1.36,
+      "volume": 11626694.2740292
     },
     {
       "symbol": "HYPE-USDT",
-      "price": 66.129,
-      "change": -0.19,
-      "volume": 10476693.5905445
+      "price": 65.956,
+      "change": -0.2,
+      "volume": 11276142.996949
+    },
+    {
+      "symbol": "STRK-USDT",
+      "price": 0.04956,
+      "change": 7.79,
+      "volume": 10624461.651588522
     }
   ]
 }
