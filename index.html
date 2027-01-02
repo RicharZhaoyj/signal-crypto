@@ -767,7 +767,12 @@ async function loadData() {
     
     const d = await res.json();
     
-    updateEl.textContent = `⏰ 最后快照：${formatSnapshotTime(d.timestamp)}`;
+    const label = formatSnapshotTime(d.timestamp);
+    const age = Date.now() - Date.parse(d.timestamp);
+    const warning = label.includes('待核实') || !Number.isFinite(age) || age < 0
+      ? ' · 时效待核实'
+      : age > 120 * 60000 ? ' · 数据已超过 2 小时，请以交易所最新数据为准' : '';
+    updateEl.textContent = `⏰ 最后快照：${label}${warning}`;
 
     safeRender(() => renderTopCoins(d));
     safeRender(() => renderOverview(d));
